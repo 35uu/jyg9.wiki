@@ -20,15 +20,15 @@
 
 ### [动态网加密入口](http://u7.c33e.ml/d2/utt/u3334g)
 
-### [新唐人高速入口](http://da2.cwr4.cf/d2/ueu/u5g)
+### [新唐人高速入口](http://u7.c33e.ml/d2/ueu/u5g)
 
-### [大纪元高速入口](http://da2.cwr4.cf/d2/uvf/u7g)
+### [大纪元高速入口](http://u7.c33e.ml/d2/uvf/u7g)
 
-### [明慧网高速入口](http://da2.cwr4.cf/d2/sau/e3u)
+### [明慧网高速入口](http://u7.c33e.ml/d2/sau/e3u)
 
-### [退党网高速入口](http://da2.cwr4.cf/d2/uhy/e8u)
+### [退党网高速入口](http://u7.c33e.ml/d2/uhy/e8u)
 
-### [禁闻网高速入口](http://da2.cwr4.cf/d2/uou/e16u)
+### [禁闻网高速入口](http://u7.c33e.ml/d2/uou/e16u)
 
 ***
 
