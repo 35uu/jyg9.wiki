@@ -18,17 +18,17 @@
 
 ### [聚缘阁禁闻导航](http://22.c33e.ml/2)
 
-### [动态网加密入口](http://u9.gaher.tk/2/778/u3334g)
+### [动态网加密入口](http://va.ghhr.cf/2/ggr4/u3334g)
 
-### [新唐人高速入口](http://u9.gaher.tk/2/776/u5g)
+### [新唐人高速入口](http://va.ghhr.cf/2/bbfr/u5g)
 
-### [大纪元高速入口](http://u9.gaher.tk/2/556/u7g)
+### [大纪元高速入口](http://va.ghhr.cf/2/ffee/u7g)
 
-### [明慧网高速入口](http://u9.gaher.tk/2/667/e3u)
+### [明慧网高速入口](http://va.ghhr.cf/2/nnnt4/e3u)
 
-### [退党网高速入口](http://u9.gaher.tk/2/886/e8u)
+### [退党网高速入口](http://va.ghhr.cf/2/ttre/e8u)
 
-### [禁闻网高速入口](http://u9.gaher.tk/2/557/e16u)
+### [禁闻网高速入口](http://va.ghhr.cf/2/nngr/e16u)
 
 ***
 
