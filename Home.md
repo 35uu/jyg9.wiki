@@ -16,7 +16,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://22.c33e.ml/2)
+### [聚缘阁禁闻导航](http://132.top.topadserver.com/1)
 
 ### [动态网加密入口](http://va.ghhr.cf/2/ggr4/u3334g)
 
