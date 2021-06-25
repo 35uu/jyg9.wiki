@@ -18,17 +18,17 @@
 
 ### [聚缘阁禁闻导航](http://tz2.machatech.com/dh1)
 
-### [动态网加密入口](http://tzs.bransw.com/2/ggr4/u3334g)
+### [动态网加密入口](http://tz2.machatech.com/2/ggr4/u3334g)
 
-### [新唐人高速入口](http://tzs.bransw.com/2/bbfr/u5g)
+### [新唐人高速入口](http://tz2.machatech.com/2/bbfr/u5g)
 
-### [大纪元高速入口](http://tzs.bransw.com/2/ffee/u7g)
+### [大纪元高速入口](http://tz2.machatech.com/2/ffee/u7g)
 
-### [明慧网高速入口](http://tzs.bransw.com/2/nnnt4/e3u)
+### [明慧网高速入口](http://tz2.machatech.com/2/nnnt4/e3u)
 
-### [退党网高速入口](http://tzs.bransw.com/2/ttre/e8u)
+### [退党网高速入口](http://tz2.machatech.com/2/ttre/e8u)
 
-### [禁闻网高速入口](http://tzs.bransw.com/2/nngr/e16u)
+### [禁闻网高速入口](http://tz2.machatech.com/2/nngr/e16u)
 
 ***
 
