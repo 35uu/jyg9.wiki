@@ -16,7 +16,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://tz2.machatech.com/dh1)
+### [聚缘阁禁闻导航](http://y2.pwlew.gq/dh1)
 
 ### [动态网加密入口](http://tz2.machatech.com/2/ggr4/u3334g)
 
