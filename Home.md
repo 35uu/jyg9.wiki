@@ -24,7 +24,7 @@
 
 ### [大纪元高速入口](http://y2.pwlew.gq/2/ffee/u7g)
 
-### [明慧网高速入口](http://y2.pwlew.gq/2/nnnt4/e3u)
+### [明慧网高速入口](http://y2.pwlew.gq/2/nnnt4/e3t)
 
 ### [退党网高速入口](http://y2.pwlew.gq/2/ttre/e8u)
 
