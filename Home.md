@@ -16,21 +16,21 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网](http://t5z2.a22.annoyingdog.site/tv)
+### [聚缘阁视频网](http://yyy4.a22.annoyingdog.site/tv)
 
-### [聚缘阁禁闻导航](http://tqz2.a22.annoyingdog.site/dh1)
+### [聚缘阁禁闻导航](http://tnn2.a22.annoyingdog.site/dh1)
 
-### [动态网加密入口](http://tzq2.a22.annoyingdog.site/2/xxx/c3334g)
+### [动态网加密入口](http://tznn2.a22.annoyingdog.site/2/xxx/c3334g)
 
-### [新唐人高速入口](http://tz2q.a22.annoyingdog.site/2/xgxx/u5x)
+### [新唐人高速入口](http://trrq.a22.annoyingdog.site/2/xgxx/u5x)
 
-### [大纪元高速入口](http://t5z2.a22.annoyingdog.site/2/xxgx/x7g)
+### [大纪元高速入口](http://t442.a22.annoyingdog.site/2/xxgx/x7g)
 
-### [明慧网高速入口](http://tyz2.a22.annoyingdog.site/2/xxgx/e3x)
+### [明慧网高速入口](http://ty66.a22.annoyingdog.site/2/xxgx/e3x)
 
-### [退党网高速入口](http://tgz2.a22.annoyingdog.site/2/xxxe/e8x)
+### [退党网高速入口](http://tg22.a22.annoyingdog.site/2/xxxe/e8x)
 
-### [禁闻网高速入口](http://tzg2.a22.annoyingdog.site/2/xexx/e16x)
+### [禁闻网高速入口](http://t777.a22.annoyingdog.site/2/xexx/e16x)
 
 ***
 
