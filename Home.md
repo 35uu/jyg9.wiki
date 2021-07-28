@@ -16,21 +16,24 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网](http://yyy4.a88u.autoelevadorrental.com.ar/tv)
+### [聚缘阁视频网](http://t7a7.ftz.fikriala.com/tv)
 
-### [聚缘阁禁闻导航](http://tnn2.a88u.autoelevadorrental.com.ar/dh1)
 
-### [动态网加密入口](http://tznn2.a88u.autoelevadorrental.com.ar/2/xxx/c3334g)
+### [聚缘阁禁闻导航](http://st7a7.ftz.fikriala.com/dh1)
 
-### [新唐人高速入口](http://trrq.a88u.autoelevadorrental.com.ar/2/xgxx/u5x)
 
-### [大纪元高速入口](http://t442.a88u.autoelevadorrental.com.ar/2/xxgx/x7g)
+### [动态网加密入口](http://w7b7.ftz.fikriala.com/a2/zzz/f444t)
 
-### [明慧网高速入口](http://ty66.a88u.autoelevadorrental.com.ar/2/xxgx/e3x)
+### [新唐人高速入口](http://t5b5.ftz.fikriala.com/a2/zzz/f5t)
 
-### [退党网高速入口](http://tg22.a88u.autoelevadorrental.com.ar/2/xxxe/e8x)
+### [大纪元高速入口](http://te76.ftz.fikriala.com/a2/zzz/f7t)
 
-### [禁闻网高速入口](http://t777.a88u.autoelevadorrental.com.ar/2/xexx/e16x)
+### [明慧网高速入口](http://t47e7.ftz.fikriala.com/a2/zzz/f3t)
+
+### [退党网高速入口](http://t2syy.ftz.fikriala.com/a2/zzz/f8t)
+
+### [禁闻网高速入口](http://t93355.ftz.fikriala.com/a2/zzz/e16f)
+
 
 ***
 
