@@ -16,10 +16,10 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网](http://t7a7.d3.djcbenjamin.com/tv)
+### [聚缘阁视频网](http://r1.rundata.info/v1)
 
 
-### [聚缘阁禁闻导航](http://st7a7.d3.djcbenjamin.com/dh1)
+### [聚缘阁禁闻导航](http://r1.rundata.info/h1)
 
 
 ### [动态网加密入口](http://r1.rundata.info/3/zzz/f444t)
