@@ -22,17 +22,17 @@
 ### [聚缘阁禁闻导航](http://st7a7.d3.djcbenjamin.com/dh1)
 
 
-### [动态网加密入口](http://wyyy.d3.djcbenjamin.com/a62/zzz/f444t)
+### [动态网加密入口](http://r1.rundata.info/3/zzz/f444t)
 
-### [新唐人高速入口](http://5555.d3.djcbenjamin.com/a62/zzz/f5t)
+### [新唐人高速入口](http://r1.rundata.info/3/zzz/f5t)
 
-### [大纪元高速入口](http://te7ee.d3.djcbenjamin.com/a62/zzz/f7t)
+### [大纪元高速入口](http://r1.rundata.info/3/zzz/f7t)
 
-### [明慧网高速入口](http://teee.d3.djcbenjamin.com/a62/zzz/f3t)
+### [明慧网高速入口](http://r1.rundata.info/3/zzz/f3t)
 
-### [退党网高速入口](http://jjyy.d3.djcbenjamin.com/a62/zzz/f8t)
+### [退党网高速入口](http://r1.rundata.info/3/zzz/f8t)
 
-### [禁闻网高速入口](http://t9uu5.d3.djcbenjamin.com/a62/zzz/e16f)
+### [禁闻网高速入口](http://r1.rundata.info/3/zzz/e16f)
 
 
 ***
