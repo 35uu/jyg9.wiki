@@ -16,21 +16,21 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网](http://br1.attt34.ai4ph.ca/tv)
+### [聚缘阁视频网](http://bnnne.attt34.ai4ph.ca/tv)
 
-### [聚缘阁禁闻导航](http://ba1.attt34.ai4ph.ca/h1)
+### [聚缘阁禁闻导航](http://bwww3.attt34.ai4ph.ca/h1)
 
-### [动态网加密入口](http://bw1.attt34.ai4ph.ca/a62/hao/e555f)
+### [动态网加密入口](http://b22213.attt34.ai4ph.ca/a62/hao/e555f)
 
-### [新唐人高速入口](http://be1.attt34.ai4ph.ca/a62/hao/e5f)
+### [新唐人高速入口](http://b88887.attt34.ai4ph.ca/a62/hao/e5f)
 
-### [大纪元高速入口](http://b331.attt34.ai4ph.ca/a62/yyy/f7t)
+### [大纪元高速入口](http://b7776.attt34.ai4ph.ca/a62/yyy/f7t)
 
-### [明慧网高速入口](http://bee21.attt34.ai4ph.ca/a62/ooo/f3t)
+### [明慧网高速入口](http://b9997.attt34.ai4ph.ca/a62/ooo/f3t)
 
-### [退党网高速入口](http://b1eee.attt34.ai4ph.ca/a62/uuu/f8t)
+### [退党网高速入口](http://b33334.attt34.ai4ph.ca/a62/uuu/f8t)
 
-### [禁闻网高速入口](http://bnnn1.attt34.ai4ph.ca/a62/ppp/e16f)
+### [禁闻网高速入口](http://2223.attt34.ai4ph.ca/a62/ppp/e16f)
 ***
 
 
