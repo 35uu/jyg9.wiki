@@ -15,6 +15,7 @@
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
 
 
 ### [动态网加密入口](https://sweet-silence-0a6e.a225.workers.dev/hvv/e555f)
