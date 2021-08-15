@@ -17,6 +17,8 @@
 
 ### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
 
+### [聚缘阁视精彩视频](https://small-field-42ea.gaew3.workers.dev)
+
 
 ### [动态网加密入口](https://sweet-silence-0a6e.a225.workers.dev/hvv/e555f)
 
