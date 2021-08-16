@@ -15,9 +15,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
 
-### [聚缘阁精彩视频](https://small-field-42ea.gaew3.workers.dev)
 
 
 ### [动态网加密入口](https://spring-smoke-b49b.254oij.workers.dev/hvv/e555f)
