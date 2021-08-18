@@ -18,17 +18,17 @@
 
 
 
-### [动态网加密入口](https://hao1.4343f.workers.dev/uhooo/y555f)
+### [动态网加密入口](https://998.wewlpj.workers.dev/uhooo/y555f)
 
-### [新唐人高速入口](https://hao1.4343f.workers.dev/tuuu/y5f)
+### [新唐人高速入口](https://998.wewlpj.workers.dev/tuuu/y5f)
 
-### [大纪元高速入口](https://hao1.4343f.workers.dev/mmuuu/y7t)
+### [大纪元高速入口](https://998.wewlpj.workers.dev/mmuuu/y7t)
 
-### [明慧网高速入口](https://hao1.4343f.workers.dev/vvvuu/y3t)
+### [明慧网高速入口](https://998.wewlpj.workers.dev/vvvuu/y3t)
 
-### [退党网高速入口](https://hao1.4343f.workers.dev/kuuu/y8t)
+### [退党网高速入口](https://998.wewlpj.workers.dev/kuuu/y8t)
 
-### [禁闻网高速入口](https://hao1.4343f.workers.dev/rruu/y16f)
+### [禁闻网高速入口](https://998.wewlpj.workers.dev/rruu/y16f)
 
 ***
 
