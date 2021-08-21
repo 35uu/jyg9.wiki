@@ -18,17 +18,17 @@
 
 
 
-### [动态网加密入口](https://547.eww3.workers.dev/ttoo/y585j)
+### [动态网加密入口](http://ey.estudioloop.com.br/bbo/y585j)
 
-### [新唐人高速入口](https://547.eww3.workers.dev/tttu/t5f)
+### [新唐人高速入口](http://ey.estudioloop.com.br/tbb/t5f)
 
-### [大纪元高速入口](https://547.eww3.workers.dev/ttuu/j7t)
+### [大纪元高速入口](http://ey.estudioloop.com.br/tbbf/j7t)
 
-### [明慧网高速入口](https://547.eww3.workers.dev/ttu/y3t)
+### [明慧网高速入口](http://ey.estudioloop.com.br/tyy/y3t)
 
-### [退党网高速入口](https://547.eww3.workers.dev/ttu/y8t)
+### [退党网高速入口](http://ey.estudioloop.com.br/tii/y8t)
 
-### [禁闻网高速入口](https://547.eww3.workers.dev/ttu/u16f)
+### [禁闻网高速入口](http://ey.estudioloop.com.br/mmk/u16f)
 
 ***
 
