@@ -26,9 +26,9 @@
 
 ### [明慧网高速入口](https://curly-cherry-994f.gaew3.workers.dev/tyy/y3t)
 
-### [退党网高速入口](https://curly-cherry-994f.gaew3.workers.dev/tii/y8t)
+### [退党网高速入口](https://aaeww.2324.workers.dev/tii/y8t)
 
-### [禁闻网高速入口](https://curly-cherry-994f.gaew3.workers.dev/mmk/u16f)
+### [禁闻网高速入口](https://aaeww.2324.workers.dev/mmk/u16f)
 
 ***
 
