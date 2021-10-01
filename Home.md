@@ -16,6 +16,8 @@
 一键点击 轻松翻墙
 
 
+### [聚缘阁视频网站](http://vt.vaqueras.com/)
+
 ### [动态网加密入口](http://ftz.fandf.hr/aoov/y555f)
 
 ### [新唐人高速入口](http://ftz.fandf.hr/uooo/y5f)
