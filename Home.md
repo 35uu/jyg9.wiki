@@ -16,17 +16,19 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](https://gentle-water-5e29.fwtg3.workers.dev/aaae/y555f)
 
-### [新唐人高速入口](https://gentle-water-5e29.fwtg3.workers.dev/ttcc/y5f)
+### [动态网加密入口](https://88u.254oij.workers.dev/aaae/y555f)
 
-### [大纪元高速入口](https://gentle-water-5e29.fwtg3.workers.dev/mttt/y7t)
+### [新唐人高速入口](https://88u.254oij.workers.dev/ttcc/y5f)
 
-### [明慧网高速入口](https://gentle-water-5e29.fwtg3.workers.dev/ttbb/y3t)
+### [大纪元高速入口](https://88u.254oij.workers.dev/mttt/y7t)
 
-### [退党网高速入口](https://gentle-water-5e29.fwtg3.workers.dev/ttuyy/y8t)
+### [明慧网高速入口](https://88u.254oij.workers.dev/ttbb/y3t)
 
-### [禁闻网高速入口](https://gentle-water-5e29.fwtg3.workers.dev/ttkk/y16f)
+### [退党网高速入口](https://88u.254oij.workers.dev/ttuyy/y8t)
+
+### [禁闻网高速入口](https://88u.254oij.workers.dev/ttkk/y16f)
+
 ***
 
 
@@ -38,7 +40,6 @@
 
 ### [大纪元实事新闻](https://github.com/fyvn2199/djy/blob/master/gb/nsc413.md?dfh#1)
 
-### [禁闻网实事新闻](https://github.com/fqnews/bnews)
 
 ### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
