@@ -16,17 +16,17 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://faa3.flatline.ro/aooaa/e333r)
+### [聚缘阁禁闻导航](https://45t.pl605.xyz/aooaa/e333r)
 
-### [动态网加密入口](http://faa3.flatline.ro/araa/e333r)
+### [动态网加密入口](https://45t.pl605.xyz/araa/e333r)
 
-### [新唐人高速入口](http://faa3.flatline.ro/aaa/e5t)
+### [新唐人高速入口](https://45t.pl605.xyz/aaa/e5t)
 
-### [大纪元高速入口](http://faa3.flatline.ro/aaea/e7t)
+### [大纪元高速入口](https://45t.pl605.xyz/aaea/e7t)
 
-### [明慧网高速入口](http://faa3.flatline.ro/aaua/e3t)
+### [明慧网高速入口](https://45t.pl605.xyz/aaua/e3t)
 
-### [退党网高速入口](http://faa3.flatline.ro/auuaa/e8t)
+### [退党网高速入口](https://45t.pl605.xyz/auuaa/e8t)
 
 
 
