@@ -16,17 +16,17 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://33t.vgu8.gq/avvvv/e333r)
+### [聚缘阁禁闻导航](https://j88.fawwa.xyz/avvvv/e333r)
 
-### [动态网加密入口](https://33t.vgu8.gq/afff/e333r)
+### [动态网加密入口](https://j88.fawwa.xyz/afff/e333r)
 
-### [新唐人高速入口](https://33t.vgu8.gq/gggg/e5t)
+### [新唐人高速入口](https://j88.fawwa.xyz/gggg/e5t)
 
-### [大纪元高速入口](https://33t.vgu8.gq/ayyyy/e7t)
+### [大纪元高速入口](https://j88.fawwa.xyz/ayyyy/e7t)
 
-### [明慧网高速入口](https://33t.vgu8.gq/aaaae/e3t)
+### [明慧网高速入口](https://j88.fawwa.xyz/aaaae/e3t)
 
-### [退党网高速入口](https://33t.vgu8.gq/auubbb/e8t)
+### [退党网高速入口](https://j88.fawwa.xyz/auubbb/e8t)
 
 
 
