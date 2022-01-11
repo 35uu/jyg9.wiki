@@ -18,15 +18,15 @@
 
 ### [聚缘阁禁闻导航](https://4e.gccbv.gq)
 
-### [动态网加密入口](https://123.49ed.ga/afff/n333r)
+### [动态网加密入口](https://z1.kppr.ml/afff/n333r)
 
-### [新唐人高速入口](https://123.49ed.ga/mmmg/e5n)
+### [新唐人高速入口](https://z1.kppr.ml/mmmg/e5n)
 
-### [大纪元高速入口](https://123.49ed.ga/yyyyy/e7n)
+### [大纪元高速入口](https://z1.kppr.ml/yyyyy/e7n)
 
-### [明慧网高速入口](https://123.49ed.ga/aakkk/e3m)
+### [明慧网高速入口](https://z1.kppr.ml/aakkk/e3m)
 
-### [退党网高速入口](https://123.49ed.ga/abbb/e8m)
+### [退党网高速入口](https://z1.kppr.ml/abbb/e8m)
 
 
 
