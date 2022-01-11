@@ -16,17 +16,17 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://773.v2553.xyz/tttt/n333r)
+### [聚缘阁禁闻导航](https://123.49ed.ga/tttt/n333r)
 
-### [动态网加密入口](https://773.v2553.xyz/afff/n333r)
+### [动态网加密入口](https://123.49ed.ga/afff/n333r)
 
-### [新唐人高速入口](https://773.v2553.xyz/mmmg/e5n)
+### [新唐人高速入口](https://123.49ed.ga/mmmg/e5n)
 
-### [大纪元高速入口](https://773.v2553.xyz/yyyyy/e7n)
+### [大纪元高速入口](https://123.49ed.ga/yyyyy/e7n)
 
-### [明慧网高速入口](https://773.v2553.xyz/aakkk/e3m)
+### [明慧网高速入口](https://123.49ed.ga/aakkk/e3m)
 
-### [退党网高速入口](https://773.v2553.xyz/abbb/e8m)
+### [退党网高速入口](https://123.49ed.ga/abbb/e8m)
 
 
 
