@@ -16,17 +16,20 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://4e.gccbv.gq)
 
-### [动态网加密入口](https://z1.kppr.ml/afff/n333r)
+### [动态网加密入口](https://a1.guut.cf/afff/n333r)
 
-### [新唐人高速入口](https://z1.kppr.ml/mmmg/e5n)
+### [新唐人高速入口](https://a1.guut.cf/mmmg/e5n)
 
-### [大纪元高速入口](https://z1.kppr.ml/yyyyy/e7n)
+### [大纪元高速入口](https://a1.guut.cf/yyyyy/e7n)
 
-### [明慧网高速入口](https://z1.kppr.ml/aakkk/e3m)
+### [明慧网高速入口](https://a1.guut.cf/aakkk/e3m)
 
-### [退党网高速入口](https://z1.kppr.ml/abbb/e8m)
+### [阿波罗高速入口](https://a1.guut.cf/aakkk/e13m)
+
+### [看中国高速入口](https://a1.guut.cf/aakkk/e11m)
+
+### [美国之音高速入口](https://a1.guut.cf/aakkk/e18m)
 
 
 
