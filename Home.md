@@ -16,7 +16,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://885.fawwa.buzz)
+### [聚缘阁禁闻导航](https://1233.lian.workers.dev)
 
 
 ### [动态网加密入口](https://333e.waba9.ga/afff/n333r)
