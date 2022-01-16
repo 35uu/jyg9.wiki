@@ -16,7 +16,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://1233.lian.workers.dev)
+### [聚缘阁禁闻导航](https://aged-darkness-d1aa.a225.workers.dev)
 
 
 ### [动态网加密入口](https://33r.waba2.gq/afff/n333r)
@@ -28,6 +28,8 @@
 ### [大纪元高速入口](https://33r.waba2.gq/yyyyy/e7n)
 
 ### [明慧网高速入口](https://33r.waba2.gq/aakkk/e3m)
+
+### [退党网高速入口](https://33r.waba2.gq/aakkk/e8m)
 
 ### [阿波罗高速入口](https://33r.waba2.gq/aakkk/e13m)
 
