@@ -16,7 +16,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://old-shadow-362b.a225.workers.dev/)
+### [聚缘阁禁闻导航](https://36.f32.workers.dev)
 
 ### [动态网加密入口](https://333g.iooza2.gq/jyg/e444r)
 
