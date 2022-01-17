@@ -18,23 +18,23 @@
 
 ### [聚缘阁禁闻导航](https://36.f32.workers.dev)
 
-### [动态网加密入口](https://333g.iooza2.gq/jyg/e444r)
+### [动态网加密入口](http://333a.iooza8.gq/jyg/e444r)
 
-### [无界网加密入口](https://333g.iooza2.gq/afff/n12r)
+### [无界网加密入口](http://333a.iooza8.gq/afff/n12r)
 
-### [新唐人高速入口](https://333g.iooza2.gq/mmmg/e5n)
+### [新唐人高速入口](http://333a.iooza8.gq/mmmg/e5n)
 
-### [大纪元高速入口](https://333g.iooza2.gq/yyyyy/e7n)
+### [大纪元高速入口](http://333a.iooza8.gq/yyyyy/e7n)
 
-### [退党网高速入口](https://333g.iooza2.gq/aakkk/e8m)
+### [退党网高速入口](http://333a.iooza8.gq/aakkk/e8m)
 
-### [明慧网高速入口](https://333g.iooza2.gq/aakkk/e3m)
+### [明慧网高速入口](http://333a.iooza8.gq/aakkk/e3m)
 
-### [阿波罗高速入口](https://333g.iooza2.gq/aakkk/e13m)
+### [阿波罗高速入口](http://333a.iooza8.gq/aakkk/e13m)
 
-### [看中国高速入口](https://333g.iooza2.gq/aakkk/e11m)
+### [看中国高速入口](http://333a.iooza8.gq/aakkk/e11m)
 
-### [美国之音高速入口](https://333g.iooza2.gq/aakkk/e18m)
+### [美国之音高速入口](http://333a.iooza8.gq/aakkk/e18m)
 
 
 
