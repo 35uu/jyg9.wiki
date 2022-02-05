@@ -21,23 +21,23 @@
 
 ### [聚缘阁禁闻导航](https://patient-field-9678.jopk.workers.dev)
 
-### [动态网加密入口](https://669.muoop.cf/dwwe3/e444r)
+### [动态网加密入口](https://g5.bttfk.ga/dwwe3/e444r)
 
-### [无界网加密入口](https://669.muoop.cf/afff/n12r)
+### [无界网加密入口](https://g5.bttfk.ga/afff/n12r)
 
-### [新唐人高速入口](https://669.muoop.cf/mmmg/e5n)
+### [新唐人高速入口](https://g5.bttfk.ga/mmmg/e5n)
 
-### [大纪元高速入口](https://669.muoop.cf/yyyyy/e7n)
+### [大纪元高速入口](https://g5.bttfk.ga/yyyyy/e7n)
 
-### [退党网高速入口](https://669.muoop.cf/aakkk/e8m)
+### [退党网高速入口](https://g5.bttfk.ga/aakkk/e8m)
 
-### [明慧网高速入口](https://669.muoop.cf/aakkk/e3m)
+### [明慧网高速入口](https://g5.bttfk.ga/aakkk/e3m)
 
-### [阿波罗高速入口](https://669.muoop.cf/aakkk/e13m)
+### [阿波罗高速入口](https://g5.bttfk.ga/aakkk/e13m)
 
-### [看中国高速入口](https://669.muoop.cf/aakkk/e11m)
+### [看中国高速入口](https://g5.bttfk.ga/aakkk/e11m)
 
-### [美国之音高速入口](https://669.muoop.cf/aakkk/e18m)
+### [美国之音高速入口](https://g5.bttfk.ga/aakkk/e18m)
 
 
 
