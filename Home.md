@@ -21,23 +21,23 @@
 
 ### [聚缘阁禁闻导航](https://patient-field-9678.jopk.workers.dev)
 
-### [动态网加密入口](https://32.kyyio.tk/dwwe3/e444r)
+### [动态网加密入口](https://58.domia.cf/dwwe3/e444r)
 
-### [无界网加密入口](https://32.kyyio.tk/afff/n12r)
+### [无界网加密入口](https://58.domia.cf/ajjg/n12r)
 
-### [新唐人高速入口](https://32.kyyio.tk/mmmg/e5n)
+### [新唐人高速入口](https://58.domia.cf/mmdd/e5n)
 
-### [大纪元高速入口](https://32.kyyio.tk/yyyyy/e7n)
+### [大纪元高速入口](https://58.domia.cf/bbby/e7n)
 
-### [退党网高速入口](https://g5.bttfk.ga/aakkk/e8m)
+### [退党网高速入口](https://58.domia.cf/attrr/e8m)
 
-### [明慧网高速入口](https://32.kyyio.tk/aakkk/e3m)
+### [明慧网高速入口](https://58.domia.cf/dddkk/e3m)
 
-### [阿波罗高速入口](https://32.kyyio.tk/aakkk/e13m)
+### [阿波罗高速入口](https://58.domia.cf/abbbk/e13m)
 
-### [看中国高速入口](https://32.kyyio.tk/aakkk/e11m)
+### [看中国高速入口](https://58.domia.cf/aammm/e11m)
 
-### [美国之音高速入口](https://32.kyyio.tk/aakkk/e18m)
+### [美国之音高速入口](https://58.domia.cf/wwwk/e18m)
 
 
 
