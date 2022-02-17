@@ -19,25 +19,24 @@
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 
-### [聚缘阁禁闻导航](https://d45.qarfew.workers.dev)
+### [动态网加密入口](https://336.httfd.ml/dwoo/u444p)
 
-### [动态网加密入口](https://3r.gace.cf/dho/u444p)
+### [无界网加密入口](https://336.httfd.ml/abbbb/n12a)
 
-### [无界网加密入口](https://3r.gace.cf/ayb/n12a)
+### [新唐人高速入口](https://336.httfd.ml/mtttt/e5r)
 
-### [新唐人高速入口](https://3r.gace.cf/mthhtt/a5r)
+### [大纪元高速入口](https://336.httfd.ml/yyyyy/e7b)
 
-### [大纪元高速入口](https://3r.gace.cf/yhhhy/e7e)
+### [退党网高速入口](https://336.httfd.ml/aakkk/e8h)
 
-### [退党网高速入口](https://3r.gace.cf/arrrkk/e8e)
+### [明慧网高速入口](https://336.httfd.ml/aakkk/e3r)
 
-### [明慧网高速入口](https://3r.gace.cf/urrk/e3b)
+### [阿波罗高速入口](https://336.httfd.ml/aakkk/e13e)
 
-### [阿波罗高速入口](https://3r.gace.cf/asskk/e13a)
+### [看中国高速入口](https://336.httfd.ml/aakkk/e11n)
 
-### [看中国高速入口](https://3r.gace.cf/aakkk/y11n)
+### [美国之音高速入口](https://336.httfd.ml/aakkk/e18m)
 
-### [美国之音高速入口](https://3r.gace.cf/annhkk/e18m)
 
 
 ***
