@@ -19,24 +19,23 @@
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 
-### [动态网加密入口](https://5r.herjy.ga/dho/u444p)
+### [动态网加密入口](https://39.zwoa5.tk/dho/u444p)
 
-### [无界网加密入口](https://5r.herjy.ga/ayb/n12a)
+### [无界网加密入口](https://39.zwoa5.tk/ayb/n12a)
 
-### [新唐人高速入口](https://5r.herjy.ga/mthhtt/a5r)
+### [新唐人高速入口](https://39.zwoa5.tk/mthhtt/a5r)
 
-### [大纪元高速入口](https://5r.herjy.ga/yhhhy/e7e)
+### [大纪元高速入口](https://39.zwoa5.tk/yhhhy/e7e)
 
-### [退党网高速入口](https://5r.herjy.ga/arrrkk/e8e)
+### [退党网高速入口](https://39.zwoa5.tk/arrrkk/e8e)
 
-### [明慧网高速入口](https://5r.herjy.ga/urrk/e3b)
+### [明慧网高速入口](https://39.zwoa5.tk/urrk/e3b)
 
-### [阿波罗高速入口](https://5r.herjy.ga/asskk/e13a)
+### [阿波罗高速入口](https://39.zwoa5.tk/asskk/e13a)
 
-### [看中国高速入口](https://5r.herjy.ga/aakkk/y11n)
+### [看中国高速入口](https://39.zwoa5.tk/aakkk/y11n)
 
-### [美国之音高速入口](https://5r.herjy.ga/annhkk/e18m)
-
+### [美国之音高速入口](https://39.zwoa5.tk/annhkk/e18m)
 
 
 ***
