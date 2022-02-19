@@ -19,24 +19,23 @@
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 
-### [动态网加密入口](https://33.zwet7.ml/dwoo/u444p)
+### [动态网加密入口](https://33a.feee.ml/dho/u444p)
 
-### [无界网加密入口](https://33.zwet7.ml/abbbb/n12a)
+### [无界网加密入口](https://33a.feee.ml/ayb/n12a)
 
-### [新唐人高速入口](https://33.zwet7.ml/mtttt/e5r)
+### [新唐人高速入口](https://33a.feee.ml/mthhtt/a5r)
 
-### [大纪元高速入口](https://33.zwet7.ml/yyyyy/e7b)
+### [大纪元高速入口](https://33a.feee.ml/yhhhy/e7e)
 
-### [退党网高速入口](https://33.zwet7.ml/aakkk/e8h)
+### [退党网高速入口](https://33a.feee.ml/arrrkk/e8e)
 
-### [明慧网高速入口](https://33.zwet7.ml/aakkk/e3r)
+### [明慧网高速入口](https://33a.feee.ml/urrk/e3b)
 
-### [阿波罗高速入口](https://33.zwet7.ml/aakkk/e13e)
+### [阿波罗高速入口](https://33a.feee.ml/asskk/e13a)
 
-### [看中国高速入口](https://33.zwet7.ml/aakkk/e11n)
+### [看中国高速入口](https://33a.feee.ml/aakkk/y11n)
 
-### [美国之音高速入口](https://33.zwet7.ml/aakkk/e18m)
-
+### [美国之音高速入口](https://33a.feee.ml/annhkk/e18m)
 ***
 
 
