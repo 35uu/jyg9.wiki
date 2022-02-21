@@ -24,23 +24,23 @@
 
 ### [聚缘阁视频网站](https://jv22.geerh.workers.dev)
 
-### [动态网加密入口](https://33m.yytth.gq/dwoo/u444p)
+### [动态网加密入口](https://33.yytth.tk/dwoo/u444p)
 
-### [无界网加密入口](https://33m.yytth.gq/abbbb/n12a)
+### [无界网加密入口](https://33.yytth.tk/abbbb/n12a)
 
-### [新唐人高速入口](https://33m.yytth.gq/mtttt/e5r)
+### [新唐人高速入口](https://33.yytth.tk/mtttt/e5r)
 
-### [大纪元高速入口](https://33m.yytth.gq/yyyyy/e7b)
+### [大纪元高速入口](https://33.yytth.tk/yyyyy/e7b)
 
-### [退党网高速入口](https://33m.yytth.gq/aakkk/e8h)
+### [退党网高速入口](https://33.yytth.tk/aakkk/e8h)
 
-### [明慧网高速入口](https://33m.yytth.gq/aakkk/e3r)
+### [明慧网高速入口](https://33.yytth.tk/aakkk/e3r)
 
-### [阿波罗高速入口](https://33m.yytth.gq/aakkk/e13e)
+### [阿波罗高速入口](https://33.yytth.tk/aakkk/e13e)
 
-### [看中国高速入口](https://33m.yytth.gq/aakkk/e11n)
+### [看中国高速入口](https://33.yytth.tk/aakkk/e11n)
 
-### [美国之音高速入口](https://33m.yytth.gq/aakkk/e18m)
+### [美国之音高速入口](https://33.yytth.tk/aakkk/e18m)
 
 ***
 
