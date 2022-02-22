@@ -24,23 +24,26 @@
 
 ### [聚缘阁视频网站](https://v23432.rsaa.workers.dev)
 
-### [动态网加密入口](https://g7.hhrrry.ga/dhott/u444p)
+### [动态网加密入口](https://335.vcsse.cf/dhfo/u444p)
 
-### [无界网加密入口](https://g7.hhrrry.ga/auuu/n12a)
+### [无界网加密入口](https://335.vcsse.cf/abbbb/m12a)
 
-### [新唐人高速入口](https://g7.hhrrry.ga/moot/a5r)
+### [新唐人高速入口](https://335.vcsse.cf/mtttt/u5r)
 
-### [大纪元高速入口](https://g7.hhrrry.ga/yhhpp/e7e)
+### [大纪元高速入口](https://335.vcsse.cf/yyyyy/u7b)
 
-### [退党网高速入口](https://g7.hhrrry.ga/arrw/e8e)
+### [退党网高速入口](https://335.vcsse.cf/aakkk/u8h)
 
-### [明慧网高速入口](https://g7.hhrrry.ga/urbb/e3b)
+### [明慧网高速入口](https://335.vcsse.cf/aakkk/e3r)
 
-### [阿波罗高速入口](https://g7.hhrrry.ga/asop/e13a)
+### [阿波罗高速入口](https://335.vcsse.cf/aakkk/t13e)
 
-### [看中国高速入口](https://g7.hhrrry.ga/aaker/y11n)
+### [看中国高速入口](https://335.vcsse.cf/aakkk/et11n)
 
-### [美国之音高速入口](https://g7.hhrrry.ga/nnkl/e18m)
+### [美国之音高速入口](https://335.vcsse.cf/aakkk/e18m)
+
+
+
 ***
 
 
@@ -51,7 +54,6 @@
 ### [24小时实事禁闻](https://github.com/fyvn2199/djy/blob/master/gb/n24hr.md?dfh#1)
 
 ### [大纪元实事新闻](https://github.com/fyvn2199/djy/blob/master/gb/nsc413.md?dfh#1)
-
 
 ### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
