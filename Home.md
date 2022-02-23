@@ -24,7 +24,7 @@
 
 ### [聚缘阁视频网站](https://v23432.rsaa.workers.dev)
 
-### [动态网加密入口](https://3e.gopee.gq/dhott/u444p)
+### [动态网加密入口](https://a2.n2remote.com/dhott/u444p)
 
 ### [无界网加密入口](https://3e.gopee.gq/auuu/n12a)
 
