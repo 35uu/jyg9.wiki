@@ -24,24 +24,23 @@
 
 ### [聚缘阁视频网站](https://v23432.rsaa.workers.dev)
 
-### [动态网加密入口](https://335.vcsse.cf/dhfo/u444p)
+### [动态网加密入口](https://3e.gopee.gq/dhott/u444p)
 
-### [无界网加密入口](https://335.vcsse.cf/abbbb/m12a)
+### [无界网加密入口](https://3e.gopee.gq/auuu/n12a)
 
-### [新唐人高速入口](https://335.vcsse.cf/mtttt/u5r)
+### [新唐人高速入口](https://3e.gopee.gq/moot/a5r)
 
-### [大纪元高速入口](https://335.vcsse.cf/yyyyy/u7b)
+### [大纪元高速入口](https://3e.gopee.gq/yhhpp/e7e)
 
-### [退党网高速入口](https://335.vcsse.cf/aakkk/u8h)
+### [退党网高速入口](https://3e.gopee.gq/arrw/e8e)
 
-### [明慧网高速入口](https://335.vcsse.cf/aakkk/e3r)
+### [明慧网高速入口](https://3e.gopee.gq/urbb/e3b)
 
-### [阿波罗高速入口](https://335.vcsse.cf/aakkk/t13e)
+### [阿波罗高速入口](https://3e.gopee.gq/asop/e13a)
 
-### [看中国高速入口](https://335.vcsse.cf/aakkk/et11n)
+### [看中国高速入口](https://3e.gopee.gq/aaker/y11n)
 
-### [美国之音高速入口](https://335.vcsse.cf/aakkk/e18m)
-
+### [美国之音高速入口](https://3e.gopee.gq/nnkl/e18m)
 
 
 ***
