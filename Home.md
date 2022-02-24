@@ -24,23 +24,23 @@
 
 ### [聚缘阁视频网站](https://vt325.uuyt.workers.dev)
 
-### [动态网加密入口](https://61.vcsse.ga/duutt/u444p)
+### [动态网加密入口](https://34.haaqq.cf/duutt/u444p)
 
-### [无界网加密入口](https://62.vcsse.ga/abbru/n12a)
+### [无界网加密入口](https://34.haaqq.cf/abbru/n12a)
 
-### [新唐人高速入口](https://63.vcsse.ga/morrt/a5r)
+### [新唐人高速入口](https://34.haaqq.cf/morrt/a5r)
 
-### [大纪元高速入口](https://61.vcsse.ga/yuup/e7e)
+### [大纪元高速入口](https://34.haaqq.cf/yuup/e7e)
 
-### [退党网高速入口](https://61.vcsse.ga/akkkw/e8e)
+### [退党网高速入口](https://34.haaqq.cf/akkkw/e8e)
 
-### [明慧网高速入口](https://61.vcsse.ga/urtb/e3b)
+### [明慧网高速入口](https://34.haaqq.cf/urtb/e3b)
 
-### [阿波罗高速入口](https://61.vcsse.ga/aso5p/e13a)
+### [阿波罗高速入口](https://34.haaqq.cf/aso5p/e13a)
 
-### [看中国高速入口](https://61.vcsse.ga/aa5ker/y11n)
+### [看中国高速入口](https://34.haaqq.cf/aa5ker/y11n)
 
-### [美国之音高速入口](https://61.vcsse.ga/nn3kl/e18m)
+### [美国之音高速入口](https://34.haaqq.cf/nn3kl/e18m)
 
 
 ***
