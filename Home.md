@@ -26,9 +26,9 @@
 
 ### [动态网加密入口](https://61.vcsse.ga/duutt/u444p)
 
-### [无界网加密入口](https://61.vcsse.ga/abbru/n12a)
+### [无界网加密入口](https://62.vcsse.ga/abbru/n12a)
 
-### [新唐人高速入口](https://61.vcsse.ga/morrt/a5r)
+### [新唐人高速入口](https://63.vcsse.ga/morrt/a5r)
 
 ### [大纪元高速入口](https://61.vcsse.ga/yuup/e7e)
 
