@@ -26,9 +26,9 @@
 
 ### [动态网加密入口](https://34.haaqq.cf/duutt/u444p)
 
-### [无界网加密入口](https://34.haaqq.cf/abbru/n12a)
+### [无界网加密入口](https://67.haaqq.cf/abbru/n12a)
 
-### [新唐人高速入口](https://34.haaqq.cf/morrt/a5r)
+### [新唐人高速入口](https://68.haaqq.cf/morrt/a5r)
 
 ### [大纪元高速入口](https://34.haaqq.cf/yuup/e7e)
 
