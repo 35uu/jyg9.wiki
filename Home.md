@@ -24,23 +24,24 @@
 
 ### [聚缘阁视频网站](https://v4.fmrb1.cf)
 
-### [动态网加密入口](https://u7.ebra5.cf/duutt/u444p)
+### [动态网加密入口](https://34.qqwie.tk/duutt/u444p)
 
-### [无界网加密入口](https://u7.ebra5.cf/abbru/n12a)
+### [无界网加密入口](https://34.qqwie.tk/abbru/n12a)
 
-### [新唐人高速入口](https://u7.ebra5.cf/morrt/a5r)
+### [新唐人高速入口](https://34.qqwie.tk/morrt/a5r)
 
-### [大纪元高速入口](https://u7.ebra5.cf/yuup/e7e)
+### [大纪元高速入口](https://34.qqwie.tk/yuup/e7e)
 
-### [退党网高速入口](https://u7.ebra5.cf/akkkw/e8e)
+### [退党网高速入口](https://34.qqwie.tk/akkkw/e8e)
 
-### [明慧网高速入口](https://u7.ebra5.cf/urtb/e3b)
+### [明慧网高速入口](https://34.qqwie.tk/urtb/e3b)
 
-### [阿波罗高速入口](https://u7.ebra5.cf/aso5p/e13a)
+### [阿波罗高速入口](https://34.qqwie.tk/aso5p/e13a)
 
-### [看中国高速入口](https://u7.ebra5.cf/aa5ker/y11n)
+### [看中国高速入口](https://34.qqwie.tk/aa5ker/y11n)
 
-### [美国之音高速入口](https://u7.ebra5.cf/nn3kl/e18m)
+### [美国之音高速入口](https://34.qqwie.tk/nn3kl/e18m)
+
 ***
 
 
