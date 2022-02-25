@@ -24,24 +24,23 @@
 
 ### [聚缘阁视频网站](https://v4.fmrb1.cf)
 
-### [动态网加密入口](https://234e.keyoo.cf/duutt/u4555p)
+### [动态网加密入口](https://369.hmio4.ga/duutt/u444p)
 
-### [无界网加密入口](https://234e.keyoo.cf/abbru/u12a)
+### [无界网加密入口](https://369.hmio4.ga/abbru/n12a)
 
-### [新唐人高速入口](https://234e.keyoo.cf/morrt/b5r)
+### [新唐人高速入口](https://369.hmio4.ga/morrt/a5r)
 
-### [大纪元高速入口](https://234e.keyoo.cf/yuup/b7e)
+### [大纪元高速入口](https://369.hmio4.ga/yuup/e7e)
 
-### [退党网高速入口](https://234e.keyoo.cf/akkkw/b8e)
+### [退党网高速入口](https://369.hmio4.ga/akkkw/e8e)
 
-### [明慧网高速入口](https://234e.keyoo.cf/urtb/b3b)
+### [明慧网高速入口](https://369.hmio4.ga/urtb/e3b)
 
-### [阿波罗高速入口](https://234e.keyoo.cf/aso5p/b13a)
+### [阿波罗高速入口](https://369.hmio4.ga/aso5p/e13a)
 
-### [看中国高速入口](https://234e.keyoo.cf/aa5ker/b11n)
+### [看中国高速入口](https://369.hmio4.ga/aa5ker/y11n)
 
-### [美国之音高速入口](https://234e.keyoo.cf/nn3kl/b18m)
-
+### [美国之音高速入口](https://369.hmio4.ga/nn3kl/e18m)
 
 ***
 
