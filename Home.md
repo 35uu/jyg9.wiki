@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v4.fmrb1.cf)
+### [聚缘阁视频网站](https://v-tooth-3dd1.eww3.workers.dev)
 
 ### [动态网加密入口](https://ha.hyyr5.cf/deett/u4555p)
 
