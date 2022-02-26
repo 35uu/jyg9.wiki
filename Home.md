@@ -24,23 +24,23 @@
 
 ### [聚缘阁视频网站](https://v4.fmrb1.cf)
 
-### [动态网加密入口](https://33a.hyyr5.ml/deett/u4555p)
+### [动态网加密入口](https://ha.hyyr5.cf/deett/u4555p)
 
-### [无界网加密入口](https://33a.hyyr5.ml/aeeu/r12a)
+### [无界网加密入口](https://ha.hyyr5.cf/aeeu/r12a)
 
-### [新唐人高速入口](https://33a.hyyr5.ml/moeert/rb5r)
+### [新唐人高速入口](https://ha.hyyr5.cf/moeert/rb5r)
 
-### [大纪元高速入口](https://33a.hyyr5.ml/yvvv/r7e)
+### [大纪元高速入口](https://ha.hyyr5.cf/yvvv/r7e)
 
-### [退党网高速入口](https://33a.hyyr5.ml/akvvkw/g8e)
+### [退党网高速入口](https://ha.hyyr5.cf/akvvkw/g8e)
 
-### [明慧网高速入口](https://33a.hyyr5.ml/uvvvb/n3b)
+### [明慧网高速入口](https://ha.hyyr5.cf/uvvvb/n3b)
 
-### [阿波罗高速入口](https://33a.hyyr5.ml/asvvvp/o13a)
+### [阿波罗高速入口](https://ha.hyyr5.cf/asvvvp/o13a)
 
-### [看中国高速入口](https://33a.hyyr5.ml/avvver/b11n)
+### [看中国高速入口](https://ha.hyyr5.cf/avvver/b11n)
 
-### [美国之音高速入口](https://33a.hyyr5.ml/nnewwl/l18m)
+### [美国之音高速入口](https://ha.hyyr5.cf/nnewwl/l18m)
 
 
 ***
