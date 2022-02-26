@@ -40,7 +40,7 @@
 
 ### [看中国高速入口](https://ha.hyyr5.cf/avvver/b11n)
 
-### [美国之音高速入口](https://ha.hyyr5.cf/nnewwl/l18m)
+### [美国之音高速入口](https://ha.hyyr5.cf/nnewwl/yl18m)
 
 
 ***
