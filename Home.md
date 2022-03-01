@@ -26,21 +26,23 @@
 
 ### [动态网加密入口](https://33.aewt5.tk/deett/u45565p)
 
-### [无界网加密入口](https://33.aewt5.tk/aeeu/n12a)
+### [动态网加密入口](https://33.421r.ga/deertt/u45565p)
 
-### [新唐人高速入口](https://33.aewt5.tk/moeert/cb5r)
+### [无界网加密入口](https://33.421r.ga/aeeu/r12a)
 
-### [大纪元高速入口](https://33.aewt5.tk/yvvv/r7c)
+### [新唐人高速入口](https://33.421r.ga/moeert/r5r)
 
-### [退党网高速入口](https://33.aewt5.tk/akvvkw/g8c)
+### [大纪元高速入口](https://33.421r.ga/yvvv/b7c)
 
-### [明慧网高速入口](https://33.aewt5.tk/uvvvb/n3c)
+### [退党网高速入口](https://33.421r.ga/aevvkw/b8c)
 
-### [阿波罗高速入口](https://33.aewt5.tk/asvvvp/c13a)
+### [明慧网高速入口](https://33.421r.ga/uveeb/n3c)
 
-### [看中国高速入口](https://33.aewt5.tk/avvver/c11n)
+### [阿波罗高速入口](https://33.421r.ga/asnnp/c13a)
 
-### [美国之音高速入口](https://33.aewt5.tk/nnewwl/cl18m)
+### [看中国高速入口](https://33.421r.ga/accer/c11n)
+
+### [美国之音高速入口](https://33.421r.ga/nneewwl/cl18m)
 
 
 ***
