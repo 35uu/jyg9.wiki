@@ -24,23 +24,23 @@
 
 ### [聚缘阁视频网站](https://aq2.6yyu.gq)
 
-### [动态网加密入口](https://33.hhaew.tk/jjttt/u45565p)
+### [动态网加密入口](https://33.baowd.ml/duyytt/t444p)
 
-### [无界网加密入口](https://33.hhaew.tk/auuuu/r12a)
+### [无界网加密入口](https://33.baowd.ml/abbu/n12t)
 
-### [新唐人高速入口](https://33.hhaew.tk/vvvrt/r5r)
+### [新唐人高速入口](https://33.baowd.ml/oofft/a5t)
 
-### [大纪元高速入口](https://33.hhaew.tk/yvee/b7c)
+### [大纪元高速入口](https://33.baowd.ml/yyyye/e7b)
 
-### [退党网高速入口](https://33.hhaew.tk/aeekw/b8c)
+### [退党网高速入口](https://33.baowd.ml/akccc/w8e)
 
-### [明慧网高速入口](https://33.hhaew.tk/uvnnb/n3c)
+### [明慧网高速入口](https://33.baowd.ml/utbbbb/e3w)
 
-### [阿波罗高速入口](https://33.hhaew.tk/aaanp/c13a)
+### [阿波罗高速入口](https://33.baowd.ml/acccs/p13a)
 
-### [看中国高速入口](https://33.hhaew.tk/accer/c11n)
+### [看中国高速入口](https://33.baowd.ml/abbbr/p11n)
 
-### [美国之音高速入口](https://33.hhaew.tk/noewwl/cl18m)
+### [美国之音高速入口](https://33.baowd.ml/nngg/y18m)
 
 
 
