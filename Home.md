@@ -24,7 +24,7 @@
 
 ### [聚缘阁视频网站](https://v5.jbcw1.ml)
 
-### [动态网加密入口](https://34e.faget.ga/jjttt/u45565p)
+### [动态网加密入口](https://3r.gsr3.tk/jjttt/u45565p)
 
 ### [无界网加密入口](https://34e.faget.ga/auuuu/r12a)
 
