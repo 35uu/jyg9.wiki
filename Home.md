@@ -24,23 +24,24 @@
 
 ### [聚缘阁视频网站](https://v5.jbcw1.ml)
 
-### [动态网加密入口](https://33e.baowd.tk/jjttt/u45565p)
+### [动态网加密入口](https://34e.faget.ga/jjttt/u45565p)
 
-### [无界网加密入口](https://33e.baowd.tk/auuuu/r12a)
+### [无界网加密入口](https://34e.faget.ga/auuuu/r12a)
 
-### [新唐人高速入口](https://33e.baowd.tk/vvvrt/r5r)
+### [新唐人高速入口](https://34e.faget.ga/vvvrt/r5r)
 
-### [大纪元高速入口](https://33e.baowd.tk/yvee/b7c)
+### [大纪元高速入口](https://34e.faget.ga/yvee/b7c)
 
-### [退党网高速入口](https://33e.baowd.tk/aeekw/b8c)
+### [退党网高速入口](https://34e.faget.ga/aeekw/b8c)
 
-### [明慧网高速入口](https://33e.baowd.tk/uvnnb/n3c)
+### [明慧网高速入口](https://34e.faget.ga/uvnnb/n3c)
 
-### [阿波罗高速入口](https://33e.baowd.tk/aaanp/c13a)
+### [阿波罗高速入口](https://34e.faget.ga/aaanp/c13a)
 
-### [看中国高速入口](https://33e.baowd.tk/accer/c11n)
+### [看中国高速入口](https://34e.faget.ga/accer/c11n)
 
-### [美国之音高速入口](https://33e.baowd.tk/noewwl/t18m)
+### [美国之音高速入口](https://34e.faget.ga/noewwl/t18m)
+
 
 
 ***
