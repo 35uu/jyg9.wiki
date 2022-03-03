@@ -22,26 +22,25 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v5.jbcw1.ml)
+### [聚缘阁视频网站](https://5v.baew.gq)
 
-### [动态网加密入口](https://3r.gsr3.tk/jjttt/u45565p)
+### [动态网加密入口](https://34r.ebra4.cf/duyytt/t444p)
 
-### [无界网加密入口](https://34e.faget.ga/auuuu/r12a)
+### [无界网加密入口](https://34r.ebra4.cf/abbu/n12t)
 
-### [新唐人高速入口](https://34e.faget.ga/vvvrt/r5r)
+### [新唐人高速入口](https://34r.ebra4.cf/oofft/a5t)
 
-### [大纪元高速入口](https://34e.faget.ga/yvee/b7c)
+### [大纪元高速入口](https://34r.ebra4.cf/yyyye/e7b)
 
-### [退党网高速入口](https://34e.faget.ga/aeekw/b8c)
+### [退党网高速入口](https://34r.ebra4.cf/akccc/w8e)
 
-### [明慧网高速入口](https://34e.faget.ga/uvnnb/n3c)
+### [明慧网高速入口](https://34r.ebra4.cf/utbbbb/e3w)
 
-### [阿波罗高速入口](https://34e.faget.ga/aaanp/c13a)
+### [阿波罗高速入口](https://34r.ebra4.cf/acccs/p13a)
 
-### [看中国高速入口](https://34e.faget.ga/accer/c11n)
+### [看中国高速入口](https://34r.ebra4.cf/abbbr/p11n)
 
-### [美国之音高速入口](https://34e.faget.ga/noewwl/t18m)
-
+### [美国之音高速入口](https://34r.ebra4.cf/nngg/y18m)
 
 
 ***
