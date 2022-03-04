@@ -24,23 +24,24 @@
 
 ### [聚缘阁视频网站](https://34.haeo.ga/)
 
-### [动态网加密入口](https://3e.aewa9.ml/jjttt/u45565p)
+### [动态网加密入口](https://axx.oyyui.ga/vvvvtt/t444p)
 
-### [无界网加密入口](https://3e.aewa9.ml/auuuu/r12a)
+### [无界网加密入口](https://axx.oyyui.ga/bzzzu/n12t)
 
-### [新唐人高速入口](https://3e.aewa9.ml/vvvrt/r5r)
+### [新唐人高速入口](https://axx.oyyui.ga/occct/a5t)
 
-### [大纪元高速入口](https://3e.aewa9.ml/yvee/b7c)
+### [大纪元高速入口](https://axx.oyyui.ga/vrrre/e7b)
 
-### [退党网高速入口](https://3e.aewa9.ml/aeekw/b8c)
+### [退党网高速入口](https://axx.oyyui.ga/rrrrc/w8e)
 
-### [明慧网高速入口](https://3e.aewa9.ml/uvnnb/n3c)
+### [明慧网高速入口](https://axx.oyyui.ga/rrrebb/e3w)
 
-### [阿波罗高速入口](https://3e.aewa9.ml/aaanp/c13a)
+### [阿波罗高速入口](https://axx.oyyui.ga/uuuus/p13a)
 
-### [看中国高速入口](https://3e.aewa9.ml/accer/c11n)
+### [看中国高速入口](https://axx.oyyui.ga/uuuur/p11n)
 
-### [美国之音高速入口](https://3e.aewa9.ml/noewwl/t18m)
+### [美国之音高速入口](https://axx.oyyui.ga/uuuug/y18m)
+
 
 
 ***
