@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://5v.baew.gq)
+### [聚缘阁视频网站](https://34.haeo.ga/)
 
 ### [动态网加密入口](https://3e.aewa9.ml/jjttt/u45565p)
 
