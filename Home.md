@@ -24,23 +24,23 @@
 
 ### [聚缘阁视频网站](https://v4.naeyu.ml)
 
-### [动态网加密入口](https://33a.faget.cf/jjcbc/u45565p)
+### [动态网加密入口](https://88u.6yyu.tk/vvvvtt/t444p)
 
-### [无界网加密入口](https://33a.faget.cf/yybbb/r12a)
+### [无界网加密入口](https://88u.6yyu.tk/bzzzu/n12t)
 
-### [新唐人高速入口](https://33a.faget.cf/ccmmm/r5r)
+### [新唐人高速入口](https://88u.6yyu.tk/occct/a5t)
 
-### [大纪元高速入口](https://33a.faget.cf/ymmm/b7c)
+### [大纪元高速入口](https://88u.6yyu.tk/vrrre/e7b)
 
-### [退党网高速入口](https://33a.faget.cf/ffwww/b8c)
+### [退党网高速入口](https://88u.6yyu.tk/rrrrc/w8e)
 
-### [明慧网高速入口](https://33a.faget.cf/cgggff/n3c)
+### [明慧网高速入口](https://88u.6yyu.tk/rrrebb/e3w)
 
-### [阿波罗高速入口](https://33a.faget.cf/ccceee/c13a)
+### [阿波罗高速入口](https://88u.6yyu.tk/uuuus/p13a)
 
-### [看中国高速入口](https://33a.faget.cf/nnnqqq/c11n)
+### [看中国高速入口](https://88u.6yyu.tk/uuuur/p11n)
 
-### [美国之音高速入口](https://33a.faget.cf/ccmml/t18m)
+### [美国之音高速入口](https://88u.6yyu.tk/uuuug/y18m)
 
 
 ***
