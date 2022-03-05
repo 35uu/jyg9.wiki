@@ -24,6 +24,8 @@
 
 ### [聚缘阁视频网站](https://vvg-fog-7279.d54413.workers.dev/)
 
+### [聚缘阁禁闻导航](https://d-wandering-breeze-a114.jooaac.workers.dev/)
+
 ### [动态网加密入口](https://88u.6yyu.tk/vvvvtt/t444p)
 
 ### [无界网加密入口](https://88u.6yyu.tk/bzzzu/n12t)
