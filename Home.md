@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v4.naeyu.ml)
+### [聚缘阁视频网站](https://vvg-fog-7279.d54413.workers.dev/)
 
 ### [动态网加密入口](https://88u.6yyu.tk/vvvvtt/t444p)
 
