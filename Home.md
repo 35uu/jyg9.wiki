@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://vaa.oopu.tk/)
+### [聚缘阁视频网站](https://v3.naeyu.ml)
 
 ### [动态网加密入口](https://33a.faget.cf/jjcbc/u45565p)
 
