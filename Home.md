@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://d-wandering-breeze-a114.jooaac.workers.dev/)
 
-### [动态网加密入口](https://88u.6yyu.tk/vvvvtt/t444p)
+### [动态网加密入口](https://33rr.ccddr.ga/cuuu/y444p)
 
-### [无界网加密入口](https://88u.6yyu.tk/bzzzu/n12t)
+### [无界网加密入口](https://33rr.ccddr.ga/buuuu/u12t)
 
-### [新唐人高速入口](https://88u.6yyu.tk/occct/a5t)
+### [新唐人高速入口](https://33rr.ccddr.ga/dkkkk/u5t)
 
-### [大纪元高速入口](https://88u.6yyu.tk/vrrre/e7b)
+### [大纪元高速入口](https://33rr.ccddr.ga/fyyyy/d7t)
 
-### [退党网高速入口](https://88u.6yyu.tk/rrrrc/w8e)
+### [退党网高速入口](https://33rr.ccddr.ga/reee/d8t)
 
-### [明慧网高速入口](https://88u.6yyu.tk/rrrebb/e3w)
+### [明慧网高速入口](https://33rr.ccddr.ga/rwwww/d3e)
 
-### [阿波罗高速入口](https://88u.6yyu.tk/uuuus/p13a)
+### [阿波罗高速入口](https://33rr.ccddr.ga/wooo/e13a)
 
-### [看中国高速入口](https://88u.6yyu.tk/uuuur/p11n)
+### [看中国高速入口](https://33rr.ccddr.ga/geeee/a11n)
 
-### [美国之音高速入口](https://88u.6yyu.tk/uuuug/y18m)
+### [美国之音高速入口](https://33rr.ccddr.ga/qyyyy/a18m)
 
 
 ***
