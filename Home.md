@@ -26,24 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://dh-resonance-54c6.tck3vfna1546.workers.dev)
 
-### [动态网高速入口](https://456.yyrru.ga/cuuu/y444p)
+### [动态网高速入口](https://33r.frtty.ml/crru/y444p)
 
-### [无界网高速入口](https://456.yyrru.ga/buuuu/u12t)
+### [无界网高速入口](https://33r.frtty.ml/aauuu/u12t)
 
-### [新唐人高速入口](https://456.yyrru.ga/dkkkk/u5t)
+### [新唐人高速入口](https://33r.frtty.ml/xxkkk/u5t)
 
-### [大纪元高速入口](https://456.yyrru.ga/fyyyy/d7t)
+### [大纪元高速入口](https://33r.frtty.ml/xxyyy/d7t)
 
-### [退党网高速入口](https://456.yyrru.ga/reee/d8t)
+### [退党网高速入口](https://33r.frtty.ml/xxee/d8t)
 
-### [明慧网高速入口](https://456.yyrru.ga/rwwww/d3e)
+### [明慧网高速入口](https://33r.frtty.ml/xxwww/d3e)
 
-### [阿波罗高速入口](https://456.yyrru.ga/wooo/e13a)
+### [阿波罗高速入口](https://33r.frtty.ml/xxoo/e13a)
 
-### [看中国高速入口](https://456.yyrru.ga/geeee/a11n)
+### [看中国高速入口](https://33r.frtty.ml/xxeee/a11n)
 
-### [美国之音高速入口](https://456.yyrru.ga/qyyyy/a18m)
-
+### [美国之音高速入口](https://33r.frtty.ml/xxyyy/a18m)
 
 ***
 
