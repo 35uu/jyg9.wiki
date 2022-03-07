@@ -24,7 +24,7 @@
 
 ### [聚缘阁视频网站](https://e4.uuuny.tk//)
 
-### [聚缘阁禁闻导航](https://dh-resonance-54c6.tck3vfna1546.workers.dev)
+### [聚缘阁禁闻导航](https://dispy-water-a50b.0fgsd-a8869.workers.dev)
 
 ### [动态网高速入口](https://343.uuuyt.cf/creee/y444p)
 
