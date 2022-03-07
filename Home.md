@@ -26,23 +26,24 @@
 
 ### [聚缘阁禁闻导航](https://dh-resonance-54c6.tck3vfna1546.workers.dev)
 
-### [动态网高速入口](https://3t.domac.cf/jjcbc/u45565p)
+### [动态网高速入口](https://343.uuuyt.cf/creee/y444p)
 
-### [无界网高速入口](https://3t.domac.cf/yybbb/r12a)
+### [无界网高速入口](https://343.uuuyt.cf/aauuu/u12t)
 
-### [新唐人高速入口](https://3t.domac.cf/ccmmm/r5r)
+### [新唐人高速入口](https://343.uuuyt.cf/yyyyk/u5t)
 
-### [大纪元高速入口](https://3t.domac.cf/ymmm/b7c)
+### [大纪元高速入口](https://343.uuuyt.cf/uuuuuy/d7t)
 
-### [退党网高速入口](https://3t.domac.cf/ffwww/b8c)
+### [退党网高速入口](https://343.uuuyt.cf/xxee/d8t)
 
-### [明慧网高速入口](https://3t.domac.cf/cgggff/n3c)
+### [明慧网高速入口](https://343.uuuyt.cf/xxwww/d3e)
 
-### [阿波罗高速入口](https://3t.domac.cf/ccceee/c13a)
+### [阿波罗高速入口](https://343.uuuyt.cf/xxoo/e13a)
 
-### [看中国高速入口](https://3t.domac.cf/nnnqqq/c11n)
+### [看中国高速入口](https://343.uuuyt.cf/xxeee/a11n)
 
-### [美国之音高速入口](https://3t.domac.cf/ccmml/t18m)
+### [美国之音高速入口](https://343.uuuyt.cf/xxyyy/a18m)
+
 ***
 
 
