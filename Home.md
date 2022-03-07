@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://dispy-water-a50b.0fgsd-a8869.workers.dev)
 
-### [动态网高速入口](https://343.uuuyt.cf/creee/y444p)
+### [动态网高速入口](https://14.uuuny.cf/creee/y444p)
 
-### [无界网高速入口](https://343.uuuyt.cf/aauuu/u12t)
+### [无界网高速入口](https://14.uuuny.cf/aauuu/u12t)
 
-### [新唐人高速入口](https://343.uuuyt.cf/yyyyk/u5t)
+### [新唐人高速入口](https://14.uuuny.cf/yyyyk/u5t)
 
-### [大纪元高速入口](https://343.uuuyt.cf/uuuuuy/d7t)
+### [大纪元高速入口](https://14.uuuny.cf/uuuuuy/d7t)
 
-### [退党网高速入口](https://343.uuuyt.cf/xxee/d8t)
+### [退党网高速入口](https://14.uuuny.cf/xxee/d8t)
 
-### [明慧网高速入口](https://343.uuuyt.cf/xxwww/d3e)
+### [明慧网高速入口](https://14.uuuny.cf/xxwww/d3e)
 
-### [阿波罗高速入口](https://343.uuuyt.cf/xxoo/e13a)
+### [阿波罗高速入口](https://14.uuuny.cf/xxoo/e13a)
 
-### [看中国高速入口](https://343.uuuyt.cf/xxeee/a11n)
+### [看中国高速入口](https://14.uuuny.cf/xxeee/a11n)
 
-### [美国之音高速入口](https://343.uuuyt.cf/xxyyy/a18m)
+### [美国之音高速入口](https://14.uuuny.cf/xxyyy/a18m)
 
 ***
 
