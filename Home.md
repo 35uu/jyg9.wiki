@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://dispy-water-a50b.0fgsd-a8869.workers.dev)
 
-### [动态网高速入口](https://yh.aabtu.cf/creee/y444p)
+### [动态网高速入口](https://qq2.hccce.ga/creee/y444p)
 
-### [无界网高速入口](https://yh.aabtu.cf/aauuu/u12t)
+### [无界网高速入口](https://qq1.hccce.ga/aauuu/u12t)
 
-### [新唐人高速入口](https://yh.aabtu.cf/yyyyk/u5t)
+### [新唐人高速入口](https://qq1.hccce.ga/yyyyk/u5t)
 
-### [大纪元高速入口](https://yh.aabtu.cf/uuuuuy/d7t)
+### [大纪元高速入口](https://qq1.hccce.ga/uuuuuy/d7t)
 
-### [退党网高速入口](https://yh.aabtu.cf/xxee/d8t)
+### [退党网高速入口](https://qq1.hccce.ga/xxee/d8t)
 
-### [明慧网高速入口](https://yh.aabtu.cf/xxwww/d3e)
+### [明慧网高速入口](https://qq1.hccce.ga/xxwww/d3e)
 
-### [阿波罗高速入口](https://yh.aabtu.cf/xxoo/e13a)
+### [阿波罗高速入口](https://qq1.hccce.ga/xxoo/e13a)
 
-### [看中国高速入口](https://yh.aabtu.cf/xxeee/a11n)
+### [看中国高速入口](https://qq1.hccce.ga/xxeee/a11n)
 
-### [美国之音高速入口](https://yh.aabtu.cf/xxyyy/a18m)
+### [美国之音高速入口](https://qq1.hccce.ga/xxyyy/a18m)
 
 ***
 
