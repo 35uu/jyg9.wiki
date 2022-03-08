@@ -24,7 +24,7 @@
 
 ### [聚缘阁视频网站](https://e4.uuuny.tk//)
 
-### [聚缘阁禁闻导航](https://dispy-water-a50b.0fgsd-a8869.workers.dev)
+### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
 ### [动态网高速入口](https://qq2.hccce.ga/creee/y444p)
 
