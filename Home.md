@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://qq2.hccce.ga/creee/y444p)
+### [动态网高速入口](https://334.bfttu.ml/creee/y444p)
 
-### [无界网高速入口](https://qq1.hccce.ga/aauuu/u12t)
+### [无界网高速入口](https://334.bfttu.ml/acccuu/u12t)
 
-### [新唐人高速入口](https://qq1.hccce.ga/yyyyk/u5t)
+### [新唐人高速入口](https://334.bfttu.ml/yyyyk/u5t)
 
-### [大纪元高速入口](https://qq1.hccce.ga/uuuuuy/d7t)
+### [大纪元高速入口](https://334.bfttu.ml/uuuuuy/d7t)
 
-### [退党网高速入口](https://qq1.hccce.ga/xxee/d8t)
+### [退党网高速入口](https://334.bfttu.ml/xxee/d8t)
 
-### [明慧网高速入口](https://qq1.hccce.ga/xxwww/d3e)
+### [明慧网高速入口](https://334.bfttu.ml/xxwww/d3e)
 
-### [阿波罗高速入口](https://qq1.hccce.ga/xxoo/e13a)
+### [阿波罗高速入口](https://334.bfttu.ml/xxoo/e13a)
 
-### [看中国高速入口](https://qq1.hccce.ga/xxeee/a11n)
+### [看中国高速入口](https://334.bfttu.ml/xtte/a11n)
 
-### [美国之音高速入口](https://qq1.hccce.ga/xxyyy/a18m)
+### [美国之音高速入口](https://334.bfttu.ml/cccyy/a18m)
 
 ***
 
