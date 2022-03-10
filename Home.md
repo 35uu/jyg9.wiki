@@ -26,23 +26,24 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://332.feeer.gq/creee/y444p)
+### [动态网高速入口](https://r4.vaaae.tk/creee/t444p)
 
-### [无界网高速入口](https://332.feeer.gq/acccuu/u12t)
+### [无界网高速入口](https://r4.vaaae.tk/acccuu/g12t)
 
-### [新唐人高速入口](https://332.feeer.gq/yyyyk/u5t)
+### [新唐人高速入口](https://r4.vaaae.tk/ycccck/u5t)
 
-### [大纪元高速入口](https://332.feeer.gq/uuuuuy/d7t)
+### [大纪元高速入口](https://r4.vaaae.tk/ucccuy/g7t)
 
-### [退党网高速入口](https://332.feeer.gq/xxee/d8t)
+### [退党网高速入口](https://r4.vaaae.tk/xxee/d8g)
 
-### [明慧网高速入口](https://332.feeer.gq/xxwww/d67)
+### [明慧网高速入口](https://r4.vaaae.tk/xxwww/d6g)
 
-### [阿波罗高速入口](https://332.feeer.gq/xxoo/e13a)
+### [阿波罗高速入口](https://r4.vaaae.tk/xxgoo/g13a)
 
-### [看中国高速入口](https://332.feeer.gq/xtte/a11n)
+### [看中国高速入口](https://r4.vaaae.tk/xttge/g11n)
 
-### [美国之音高速入口](https://332.feeer.gq/cccyy/a18m)
+### [美国之音高速入口](https://r4.vaaae.tk/ccgggy/g18m)
+
 
 ***
 
