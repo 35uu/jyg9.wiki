@@ -26,24 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://33.geegh.tk/creee/t444p)
+### [动态网高速入口](https://33a.feeer.ml/creee/t444p)
 
-### [无界网高速入口](https://33.geegh.tk/acccuu/g12t)
+### [无界网高速入口](https://33a.feeer.ml/acccuu/g12t)
 
-### [新唐人高速入口](https://33.geegh.tk/ycccck/u5t)
+### [新唐人高速入口](https://33a.feeer.ml/ycccck/u5t)
 
-### [大纪元高速入口](https://33.geegh.tk/ucccuy/g7t)
+### [大纪元高速入口](https://33a.feeer.ml/ucccuy/g7t)
 
-### [退党网高速入口](https://33.geegh.tk/xxee/d8g)
+### [退党网高速入口](https://33a.feeer.ml/xxee/d8g)
 
-### [明慧网高速入口](https://33.geegh.tk/xxwww/d6g)
+### [明慧网高速入口](https://33a.feeer.ml/xxwww/d6g)
 
-### [阿波罗高速入口](https://33.geegh.tk/xxgoo/g13a)
+### [阿波罗高速入口](https://33a.feeer.ml/xxgoo/g13a)
 
-### [看中国高速入口](https://33.geegh.tk/xttge/g11n)
+### [看中国高速入口](https://33a.feeer.ml/xttge/g11n)
 
-### [美国之音高速入口](https://33.geegh.tk/ccgggy/g18m)
-
+### [美国之音高速入口](https://33a.feeer.ml/ccgggy/g18m)
 
 
 ***
