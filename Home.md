@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://3q.421y.tk/creee/t444p)
+### [动态网高速入口](https://rrf.aoope.tk/cffee/t444p)
 
-### [无界网高速入口](https://3q.421y.tk/acccuu/g12t)
+### [无界网高速入口](https://rrf.aoope.tk/accuu/g12t)
 
-### [新唐人高速入口](https://3q.421y.tk/ycccck/u5t)
+### [新唐人高速入口](https://rrf.aoope.tk/jjjck/u5t)
 
-### [大纪元高速入口](https://3q.421y.tk/ucccuy/g7t)
+### [大纪元高速入口](https://rrf.aoope.tk/uccvv/g7t)
 
-### [退党网高速入口](https://3q.421y.tk/xxee/d8g)
+### [退党网高速入口](https://rrf.aoope.tk/xxeew/d8g)
 
-### [明慧网高速入口](https://3q.421y.tk/xxwww/d6g)
+### [明慧网高速入口](https://rrf.aoope.tk/xxaaaw/d6g)
 
-### [阿波罗高速入口](https://3q.421y.tk/xxgoo/g13a)
+### [阿波罗高速入口](https://rrf.aoope.tk/xbbbb/g13a)
 
-### [看中国高速入口](https://3q.421y.tk/xttge/g11n)
+### [看中国高速入口](https://rrf.aoope.tk/xttge/g11n)
 
-### [美国之音高速入口](https://3q.421y.tk/ccgggy/g18m)
+### [美国之音高速入口](https://rrf.aoope.tk/ccgggy/g18m)
 
 
 
