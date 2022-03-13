@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://339.jsre4.gq/creee/y444p)
+### [动态网高速入口](https://g5.jsrcc.ga/creee/y444p)
 
-### [无界网高速入口](https://339.jsre4.gq/anvuu/y12t)
+### [无界网高速入口](https://g5.jsrcc.ga/anvuu/y12t)
 
-### [新唐人高速入口](https://339.jsre4.gq/ycccck/m5t)
+### [新唐人高速入口](https://g5.jsrcc.ga/ycccck/m5t)
 
-### [大纪元高速入口](https://339.jsre4.gq/ucvvuy/m7t)
+### [大纪元高速入口](https://g5.jsrcc.ga/ucvvuy/m7t)
 
-### [退党网高速入口](https://339.jsre4.gq/xeeee/d8m)
+### [退党网高速入口](https://g5.jsrcc.ga/xeeee/d8m)
 
-### [明慧网高速入口](https://339.jsre4.gq/xxwww/e6m)
+### [明慧网高速入口](https://g5.jsrcc.ga/xxwww/e6m)
 
-### [阿波罗高速入口](https://339.jsre4.gq/xxgoo/m13a)
+### [阿波罗高速入口](https://g5.jsrcc.ga/xxgoo/m13a)
 
-### [看中国高速入口](https://339.jsre4.gq/xttege/m11n)
+### [看中国高速入口](https://g5.jsrcc.ga/xttege/m11n)
 
-### [美国之音高速入口](https://339.jsre4.gq/cbbggy/m18m)
+### [美国之音高速入口](https://g5.jsrcc.ga/cbbggy/m18m)
 
 
 
