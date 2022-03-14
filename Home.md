@@ -26,24 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://45.wrree.tk/rreee/y444p)
+### [动态网高速入口](https://8u.wrree.ga/rreee/y444p)
 
-### [无界网高速入口](https://45.wrree.tk/anttu/b12t)
+### [无界网高速入口](https://8u.wrree.ga/anttu/b12t)
 
-### [新唐人高速入口](https://45.wrree.tk/vvvaak/m5b)
+### [新唐人高速入口](https://8u.wrree.ga/vvvaak/m5b)
 
-### [大纪元高速入口](https://45.wrree.tk/aaaauy/m7b)
+### [大纪元高速入口](https://8u.wrree.ga/aaaauy/m7b)
 
-### [退党网高速入口](https://45.wrree.tk/xnnnn/d8w)
+### [退党网高速入口](https://8u.wrree.ga/xnnnn/d8w)
 
-### [明慧网高速入口](https://45.wrree.tk/rrrrrw/w6m)
+### [明慧网高速入口](https://8u.wrree.ga/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://45.wrree.tk/ggggoo/w13a)
+### [阿波罗高速入口](https://8u.wrree.ga/ggggoo/w13a)
 
-### [看中国高速入口](https://45.wrree.tk/xttege/w11n)
+### [看中国高速入口](https://8u.wrree.ga/xttege/w11n)
 
-### [美国之音高速入口](https://45.wrree.tk/ccaaay/w18m)
-
+### [美国之音高速入口](https://8u.wrree.ga/ccaaay/w18m)
 
 
 ***
