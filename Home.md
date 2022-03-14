@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://34.vaatt.ga/cffee/u44774p)
+### [动态网高速入口](https://1a.fincc.cf/cffee/u44774p)
 
-### [无界网高速入口](https://34.vaatt.ga/accuu/u12t)
+### [无界网高速入口](https://1a.fincc.cf/accuu/u12t)
 
-### [新唐人高速入口](https://34.vaatt.ga/jjjck/t5t)
+### [新唐人高速入口](https://1a.fincc.cf/jjjck/t5t)
 
-### [大纪元高速入口](https://34.vaatt.ga/uccvv/g7t)
+### [大纪元高速入口](https://1a.fincc.cf/uccvv/g7t)
 
-### [退党网高速入口](https://34.vaatt.ga/xxeew/d8g)
+### [退党网高速入口](https://1a.fincc.cf/xxeew/d8g)
 
-### [明慧网高速入口](https://34.vaatt.ga/xxaaaw/e6g)
+### [明慧网高速入口](https://1a.fincc.cf/xxaaaw/e6g)
 
-### [阿波罗高速入口](https://34.vaatt.ga/xbbbb/e13a)
+### [阿波罗高速入口](https://1a.fincc.cf/xbbbb/e13a)
 
-### [看中国高速入口](https://34.vaatt.ga/xttge/e11n)
+### [看中国高速入口](https://1a.fincc.cf/xttge/e11n)
 
-### [美国之音高速入口](https://34.vaatt.ga/ccgggy/e18m)
+### [美国之音高速入口](https://1a.fincc.cf/ccgggy/e18m)
 
 
 
