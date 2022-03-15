@@ -26,23 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://e1.gaaet.cf/ccssd/u44774p)
+### [动态网高速入口](https://acuuo.cf/ccssd/u44774p)
 
-### [无界网高速入口](https://e1.gaaet.cf/sssuu/u12t)
+### [无界网高速入口](https://acuuo.cf/sssuu/u12t)
 
-### [新唐人高速入口](https://e1.gaaet.cf/jjsssc/t5t)
+### [新唐人高速入口](https://acuuo.cf/jjsssc/t5t)
 
-### [大纪元高速入口](https://e1.gaaet.cf/bbvsv/g7t)
+### [大纪元高速入口](https://acuuo.cf/bbvsv/g7t)
 
-### [退党网高速入口](https://e1.gaaet.cf/xssw/d8g)
+### [退党网高速入口](https://acuuo.cf/xssw/d8g)
 
-### [明慧网高速入口](https://e1.gaaet.cf/ggaasw/e6g)
+### [明慧网高速入口](https://acuuo.cf/ggaasw/e6g)
 
-### [阿波罗高速入口](https://e1.gaaet.cf/xnnsn/e13a)
+### [阿波罗高速入口](https://acuuo.cf/xnnsn/e13a)
 
-### [看中国高速入口](https://e1.gaaet.cf/xaasa/e11n)
+### [看中国高速入口](https://acuuo.cf/xaasa/e11n)
 
-### [美国之音高速入口](https://e1.gaaet.cf/ssssy/e18m)
+### [美国之音高速入口](https://acuuo.cf/ssssy/e18m)
 
 ***
 
