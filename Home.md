@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](http://gva.gzone.co.kr)
+### [聚缘阁视频网站](https://11.acbbr.ga/)
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
