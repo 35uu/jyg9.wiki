@@ -26,24 +26,23 @@
 
 ### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://6u.gaaet.tk/rreee/y444p)
+### [动态网高速入口](https://4.bacce.gq/ccssd/u44774p)
 
-### [无界网高速入口](https://6u.gaaet.tk/anttu/b12t)
+### [无界网高速入口](https://4.bacce.gq/sssuu/u12t)
 
-### [新唐人高速入口](https://6u.gaaet.tk/vvvaak/m5b)
+### [新唐人高速入口](https://4.bacce.gq/jjsssc/t5t)
 
-### [大纪元高速入口](https://6u.gaaet.tk/aaaauy/m7b)
+### [大纪元高速入口](https://4.bacce.gq/bbvsv/g7t)
 
-### [退党网高速入口](https://6u.gaaet.tk/xnnnn/d8w)
+### [退党网高速入口](https://4.bacce.gq/xssw/d8g)
 
-### [明慧网高速入口](https://6u.gaaet.tk/rrrrrw/w6m)
+### [明慧网高速入口](https://4.bacce.gq/ggaasw/e6g)
 
-### [阿波罗高速入口](https://6u.gaaet.tk/ggggoo/w13a)
+### [阿波罗高速入口](https://4.bacce.gq/xnnsn/e13a)
 
-### [看中国高速入口](https://6u.gaaet.tk/xttege/w11n)
+### [看中国高速入口](https://4.bacce.gq/xaasa/e11n)
 
-### [美国之音高速入口](https://6u.gaaet.tk/ccaaay/w18m)
-
+### [美国之音高速入口](https://4.bacce.gq/ssssy/e18m)
 
 ***
 
