@@ -24,25 +24,25 @@
 
 ### [聚缘阁视频网站](https://q4.getaa.gq)
 
-### [聚缘阁禁闻导航](https://falling-rice-1bec.uioj.workers.dev)
 
-### [动态网高速入口](https://33.getaa.ml/ccssd/u44774p)
 
-### [无界网高速入口](https://33.getaa.ml/sssuu/u12t)
+### [动态网高速入口](https://3h.domta.tk/ccssd/u44774p)
 
-### [新唐人高速入口](https://33.getaa.ml/jjsssc/t5t)
+### [无界网高速入口](https://3h.domta.tk/sssuu/u12t)
 
-### [大纪元高速入口](https://33.getaa.ml/bbvsv/g7t)
+### [新唐人高速入口](https://3h.domta.tk/jjsssc/t5t)
 
-### [退党网高速入口](https://33.getaa.ml/xssw/d8g)
+### [大纪元高速入口](https://3h.domta.tk/bbvsv/g7t)
 
-### [明慧网高速入口](https://33.getaa.ml/ggaasw/e6g)
+### [退党网高速入口](https://3h.domta.tk/xssw/d8g)
 
-### [阿波罗高速入口](https://33.getaa.ml/xnnsn/e13a)
+### [明慧网高速入口](https://3h.domta.tk/ggaasw/e6g)
 
-### [看中国高速入口](https://33.getaa.ml/xaasa/e11n)
+### [阿波罗高速入口](https://3h.domta.tk/xnnsn/e13a)
 
-### [美国之音高速入口](https://33.getaa.ml/ssssy/e18m)
+### [看中国高速入口](https://3h.domta.tk/xaasa/e11n)
+
+### [美国之音高速入口](https://3h.domta.tk/ssssy/e18m)
 
 
 ***
