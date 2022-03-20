@@ -22,7 +22,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://4.huuae.gq)
+### [聚缘阁视频网站](https://v-mode-8949.joop.workers.dev)
 
 
 
