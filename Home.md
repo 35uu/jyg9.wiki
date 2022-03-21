@@ -22,9 +22,9 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://2r.oowwc.tk)
+### [聚缘阁视频网站](https://9k.natco.tk/)
 
-### [新视觉视频系列](https://2r.oowwc.tk/sj.html)
+### [新视觉视频系列](https://9k.natco.tk/sj.html)
 
 ### [动态网高速入口](https://34.oowwc.cf/ccssd/u44774p)
 
