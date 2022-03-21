@@ -22,9 +22,9 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v-mode-8949.joop.workers.dev)
+### [聚缘阁视频网站](https://2r.oowwc.tk)
 
-
+### [新视觉视频系列](https://2r.oowwc.tk/sj.html)
 
 ### [动态网高速入口](https://34.ooewc.tk/ccssd/u44774p)
 
