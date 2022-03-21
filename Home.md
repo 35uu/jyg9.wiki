@@ -26,23 +26,23 @@
 
 ### [新视觉视频系列](https://2r.oowwc.tk/sj.html)
 
-### [动态网高速入口](https://34.ooewc.tk/ccssd/u44774p)
+### [动态网高速入口](https://34.oowwc.cf/ccssd/u44774p)
 
-### [无界网高速入口](https://34.ooewc.tk/sssuu/u12t)
+### [无界网高速入口](https://34.oowwc.cf/sssuu/u12t)
 
-### [新唐人高速入口](https://34.ooewc.tk/jjsssc/t5t)
+### [新唐人高速入口](https://34.oowwc.cf/jjsssc/t5t)
 
-### [大纪元高速入口](https://34.ooewc.tk/bbvsv/g7t)
+### [大纪元高速入口](https://34.oowwc.cf/bbvsv/g7t)
 
-### [退党网高速入口](https://34.ooewc.tk/xssw/d8g)
+### [退党网高速入口](https://34.oowwc.cf/xssw/d8g)
 
-### [明慧网高速入口](https://34.ooewc.tk/ggaasw/e6g)
+### [明慧网高速入口](https://34.oowwc.cf/ggaasw/e3g)
 
-### [阿波罗高速入口](https://34.ooewc.tk/xnnsn/e13a)
+### [阿波罗高速入口](https://34.oowwc.cf/xnnsn/e13a)
 
-### [看中国高速入口](https://34.ooewc.tk/xaasa/e11n)
+### [看中国高速入口](https://34.oowwc.cf/xaasa/e11n)
 
-### [美国之音高速入口](https://34.ooewc.tk/ssssy/e18m)
+### [美国之音高速入口](https://34.oowwc.cf/ssssy/e18m)
 
 ***
 
