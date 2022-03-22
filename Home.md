@@ -22,9 +22,9 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v3lab-b178.baaw.workers.dev)
+### [聚缘阁视频网站](https://e.maiye.cf)
 
-### [新视觉视频系列](https://v3lab-b178.baaw.workers.dev/sj.html)
+### [新视觉视频系列](https://e.maiye.cf/sj.html)
 
 ### [动态网高速入口](https://3.mssre.tk/ccssd/u44774p)
 
