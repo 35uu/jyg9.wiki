@@ -22,9 +22,9 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://9k.natco.tk/)
+### [聚缘阁视频网站](https://v3lab-b178.baaw.workers.dev)
 
-### [新视觉视频系列](https://9k.natco.tk/sj.html)
+### [新视觉视频系列](https://v3lab-b178.baaw.workers.dev/sj.html)
 
 ### [动态网高速入口](https://a44.natco.ga/ccssd/u44774p)
 
