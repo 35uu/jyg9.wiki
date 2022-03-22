@@ -26,23 +26,23 @@
 
 ### [新视觉视频系列](https://v3lab-b178.baaw.workers.dev/sj.html)
 
-### [动态网高速入口](https://a44.natco.ga/ccssd/u44774p)
+### [动态网高速入口](https://3.mssre.tk/ccssd/u44774p)
 
-### [无界网高速入口](https://a44.natco.ga/sssuu/u12t)
+### [无界网高速入口](https://3.mssre.tk/sssuu/u12t)
 
-### [新唐人高速入口](https://a44.natco.ga/jjsssc/t5t)
+### [新唐人高速入口](https://3.mssre.tk/jjsssc/t5t)
 
-### [大纪元高速入口](https://a44.natco.ga/bbvsv/g7t)
+### [大纪元高速入口](https://3.mssre.tk/bbvsv/g7t)
 
-### [退党网高速入口](https://a44.natco.ga/xssw/d8g)
+### [退党网高速入口](https://3.mssre.tk/xssw/d8g)
 
-### [明慧网高速入口](https://a44.natco.ga/ggaasw/e3g)
+### [明慧网高速入口](https://3.mssre.tk/ggaasw/e3g)
 
-### [阿波罗高速入口](https://a44.natco.ga/xnnsn/e13a)
+### [阿波罗高速入口](https://3.mssre.tk/xnnsn/e13a)
 
-### [看中国高速入口](https://a44.natco.ga/xaasa/e11n)
+### [看中国高速入口](https://3.mssre.tk/xaasa/e11n)
 
-### [美国之音高速入口](https://a44.natco.ga/ssssy/e18m)
+### [美国之音高速入口](https://3.mssre.tk/ssssy/e18m)
 
 ***
 
