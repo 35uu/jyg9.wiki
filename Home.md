@@ -22,9 +22,9 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://e.maiye.cf)
+### [聚缘阁视频网站](https://j.mqia3.gq)
 
-### [新视觉视频系列](https://e.maiye.cf/sj.html)
+### [新视觉视频系列](https://j.mqia3.gq/sj.html)
 
 ### [动态网高速入口](https://3b.mqia4.gq/ccssd/u44774p)
 
