@@ -26,24 +26,23 @@
 
 ### [新视觉视频系列](https://e.maiye.cf/sj.html)
 
-### [动态网高速入口](https://3.mssre.ml/ccssd/u44774p)
+### [动态网高速入口](https://3a.aniac6.ml/ccssd/u44774p)
 
-### [无界网高速入口](https://3.mssre.ml/sssuu/u12t)
+### [无界网高速入口](https://3a.aniac6.ml/sssuu/u12t)
 
-### [新唐人高速入口](https://3.mssre.ml/jjsssc/t5t)
+### [新唐人高速入口](https://3a.aniac6.ml/jjsssc/t5t)
 
-### [大纪元高速入口](https://3.mssre.ml/bbvsv/g7t)
+### [大纪元高速入口](https://3a.aniac6.ml/bbvsv/g7t)
 
-### [退党网高速入口](https://3.mssre.ml/xssw/d8g)
+### [退党网高速入口](https://3a.aniac6.ml/xssw/d8g)
 
-### [明慧网高速入口](https://3.mssre.ml/ggaasw/e3g)
+### [明慧网高速入口](https://3a.aniac6.ml/ggaasw/e3g)
 
-### [阿波罗高速入口](https://3.mssre.ml/xnnsn/e13a)
+### [阿波罗高速入口](https://3a.aniac6.ml/xnnsn/e13a)
 
-### [看中国高速入口](https://3.mssre.ml/xaasa/e11n)
+### [看中国高速入口](https://3a.aniac6.ml/xaasa/e11n)
 
-### [美国之音高速入口](https://3.mssre.ml/ssssy/e18m)
-
+### [美国之音高速入口](https://3a.aniac6.ml/ssssy/e18m)
 ***
 
 
