@@ -26,23 +26,24 @@
 
 ### [新视觉视频系列](https://j.mqia3.gq/sj.html)
 
-### [动态网高速入口](https://3b.mqia4.gq/ccssd/u44774p)
+### [动态网高速入口](https://4.accte.tk/ccssd/r44774p)
 
-### [无界网高速入口](https://3b.mqia4.gq/sssuu/y12t)
+### [无界网高速入口](https://3f.accte.tk/ssgg/b12t)
 
-### [新唐人高速入口](https://3b.mqia4.gq/jjsssc/b5t)
+### [新唐人高速入口](https://3f.accte.tk/ggssc/w5t)
 
-### [大纪元高速入口](https://3b.mqia4.gq/bbvsv/b7t)
+### [大纪元高速入口](https://3f.accte.tk/bbvgg/e7t)
 
-### [退党网高速入口](https://3b.mqia4.gq/xssw/b8g)
+### [退党网高速入口](https://3f.accte.tk/xshh/b8e)
 
-### [明慧网高速入口](https://3b.mqia4.gq/ggaasw/b3g)
+### [明慧网高速入口](https://3f.accte.tk/ggaasw/b3e)
 
-### [阿波罗高速入口](https://3b.mqia4.gq/xnnsn/t13a)
+### [阿波罗高速入口](https://3f.accte.tk/xnnsn/t13e)
 
-### [看中国高速入口](https://3b.mqia4.gq/xaasa/t11n)
+### [看中国高速入口](https://3f.accte.tk/xaasa/t11n)
 
-### [美国之音高速入口](https://3b.mqia4.gq/ssssy/t18m)
+### [美国之音高速入口](https://3f.accte.tk/ssssy/q18m)
+
 
 ***
 
