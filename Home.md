@@ -23,9 +23,9 @@
 
 ### [聚缘阁禁闻导航](https://r.fwe3.ga)
 
-### [聚缘阁视频网站](https://v3.ceert.tk)
+### [聚缘阁视频网站](https://v2.fwe3.ga)
 
-### [新世纪视频系列](https://v3.ceert.tk/sj.html)
+### [新世纪视频系列](https://v2.fwe3.ga/sj.html)
 
 ### [动态网高速入口](https://4r.ppoiu.ml/45552/t44774p)
 
