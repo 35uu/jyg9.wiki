@@ -27,23 +27,23 @@
 
 ### [新世纪视频系列](https://v3.ceert.tk/sj.html)
 
-### [动态网高速入口](https://355.tuoo.ga/3333/r44774p)
+### [动态网高速入口](https://4r.ppoiu.ml/45552/t44774p)
 
-### [无界网高速入口](https://355.tuoo.ga/3333/b12t)
+### [无界网高速入口](https://4r.ppoiu.ml/45552/b12t)
 
-### [新唐人高速入口](https://355.tuoo.ga/3333/w5t)
+### [新唐人高速入口](https://4r.ppoiu.ml/45552/b5t)
 
-### [大纪元高速入口](https://355.tuoo.ga/3333/e7t)
+### [大纪元高速入口](https://4r.ppoiu.ml/45552/b7t)
 
-### [退党网高速入口](https://355.tuoo.ga/3333/b8e)
+### [退党网高速入口](https://4r.ppoiu.ml/45552/b8e)
 
-### [明慧网高速入口](https://355.tuoo.ga/3333/b3e)
+### [明慧网高速入口](https://4r.ppoiu.ml/45552/v3e)
 
-### [阿波罗高速入口](https://355.tuoo.ga/3333/t13e)
+### [阿波罗高速入口](https://4r.ppoiu.ml/45552/v13e)
 
-### [看中国高速入口](https://355.tuoo.ga/3333/t11n)
+### [看中国高速入口](https://4r.ppoiu.ml/45552/v11n)
 
-### [美国之音高速入口](https://355.tuoo.ga/3333/q18m)
+### [美国之音高速入口](https://4r.ppoiu.ml/45552/v18m)
 
 ***
 
