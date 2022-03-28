@@ -27,24 +27,23 @@
 
 ### [新世纪视频系列](https://v2.fwe3.ga/sj.html)
 
-### [动态网高速入口](https://33.aart.ga/ccssd/u44774p)
+### [动态网高速入口](https://32.gaae.ga/ccssd/u44774p)
 
-### [无界网高速入口](https://33.aart.ga/sssuu/u12t)
+### [无界网高速入口](https://32.gaae.ga/sssuu/u12t)
 
-### [新唐人高速入口](https://33.aart.ga/jjsssc/t5t)
+### [新唐人高速入口](https://32.gaae.ga/jjsssc/t5t)
 
-### [大纪元高速入口](https://33.aart.ga/bbvsv/g7t)
+### [大纪元高速入口](https://32.gaae.ga/bbvsv/g7t)
 
-### [退党网高速入口](https://33.aart.ga/xssw/d8g)
+### [退党网高速入口](https://32.gaae.ga/xssw/d8g)
 
-### [明慧网高速入口](https://33.aart.ga/ggaasw/e3g)
+### [明慧网高速入口](https://32.gaae.ga/ggaasw/e3g)
 
-### [阿波罗高速入口](https://33.aart.ga/xnnsn/e13a)
+### [阿波罗高速入口](https://32.gaae.ga/xnnsn/e13a)
 
-### [看中国高速入口](https://33.aart.ga/xaasa/e11n)
+### [看中国高速入口](https://32.gaae.ga/xaasa/e11n)
 
-### [美国之音高速入口](https://33.aart.ga/ssssy/e18m)
-
+### [美国之音高速入口](https://32.gaae.ga/ssssy/e18m)
 ***
 
 
