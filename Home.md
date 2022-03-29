@@ -27,23 +27,23 @@
 
 ### [新世纪视频系列](https://v4.goou.gq/sj.html)
 
-### [动态网高速入口](https://3a.fwe3.tk/158745/u44774p)
+### [动态网高速入口](https://3.haor.tk/ccssd/u44774p)
 
-### [无界网高速入口](https://3a.fwe3.tk/158745/u12t)
+### [无界网高速入口](https://3.haor.tk/sssuu/u12t)
 
-### [新唐人高速入口](https://3a.fwe3.tk/158745/t5t)
+### [新唐人高速入口](https://3.haor.tk/jjsssc/t5t)
 
-### [大纪元高速入口](https://3a.fwe3.tk/158745/g7t)
+### [大纪元高速入口](https://3.haor.tk/bbvsv/g7t)
 
-### [退党网高速入口](https://3a.fwe3.tk/158745/d8g)
+### [退党网高速入口](https://3.haor.tk/xssw/d8g)
 
-### [明慧网高速入口](https://3a.fwe3.tk/158745/e3g)
+### [明慧网高速入口](https://3.haor.tk/ggaasw/e3g)
 
-### [阿波罗高速入口](https://3a.fwe3.tk/158745/e13a)
+### [阿波罗高速入口](https://3.haor.tk/xnnsn/e13a)
 
-### [看中国高速入口](https://3a.fwe3.tk/158745/e11n)
+### [看中国高速入口](https://3.haor.tk/xaasa/e11n)
 
-### [美国之音高速入口](https://3a.fwe3.tk/158745/e18m)
+### [美国之音高速入口](https://3.haor.tk/ssssy/e18m)
 
 ***
 
