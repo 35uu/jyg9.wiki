@@ -21,11 +21,11 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://r.fwe3.ga)
+### [聚缘阁禁闻导航](https://v4.goou.gq)
 
-### [聚缘阁视频网站](https://v2.fwe3.ga)
+### [聚缘阁视频网站](https://v4.goou.gq)
 
-### [新世纪视频系列](https://v2.fwe3.ga/sj.html)
+### [新世纪视频系列](https://v4.goou.gq/sj.html)
 
 ### [动态网高速入口](https://3a.fwe3.tk/158745/u44774p)
 
