@@ -21,11 +21,11 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://v4.goou.gq)
+### [聚缘阁禁闻导航](https://2.nvaae.ga)
 
-### [聚缘阁视频网站](https://v4.goou.gq)
+### [聚缘阁视频网站](https://2.nvaae.ga)
 
-### [新世纪视频系列](https://v4.goou.gq/sj.html)
+### [新世纪视频系列](https://2.nvaae.ga/sj.html)
 
 ### [动态网高速入口](https://3.gaae.ga/54786/u44774p)
 
