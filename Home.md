@@ -21,11 +21,11 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://2.nvaae.ga)
+### [聚缘阁禁闻导航](https://dt-base-ee36.maw3.workers.dev)
 
-### [聚缘阁视频网站](https://2.nvaae.ga)
+### [聚缘阁视频网站](https://v-shape-52ee.abjt.workers.dev)
 
-### [新世纪视频系列](https://2.nvaae.ga/sj.html)
+### [新世纪视频系列](https://v-shape-52ee.abjt.workers.dev/sj.html)
 
 ### [动态网高速入口](https://3.ccaoe.cf/54786/u44774p)
 
