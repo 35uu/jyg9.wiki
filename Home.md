@@ -21,7 +21,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://dt-base-ee36.maw3.workers.dev)
+### [聚缘阁禁闻导航](https://s.deaac.cf)
 
 ### [聚缘阁视频网站](https://v-shape-52ee.abjt.workers.dev)
 
