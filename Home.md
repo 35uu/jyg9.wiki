@@ -21,7 +21,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://d33.421u.cf/hao/e20e/)
+### [聚缘阁禁闻导航](https://6633ing-moon-747f.gi6vi15d.workers.dev/hao/e20e/)
 
 ### [动态网高速入口](https://33.hree.ga/366698/u44774p)
 
