@@ -23,28 +23,23 @@
 
 ### [聚缘阁禁闻导航](https://s.deaac.cf)
 
-### [聚缘阁视频网站](https://v-shape-52ee.abjt.workers.dev)
+### [动态网高速入口](https://3g.aart.ml/15847/u44774p)
 
-### [新世纪视频系列](https://v-shape-52ee.abjt.workers.dev/sj.html)
+### [无界网高速入口](https://3g.aart.ml/15847/u12t)
 
-### [动态网高速入口](https://3g.byui.ga/366698/u44774p)
+### [新唐人高速入口](https://3g.aart.ml/15847/t5t)
 
-### [无界网高速入口](https://3g.byui.ga/366698/u12t)
+### [大纪元高速入口](https://3g.aart.ml/15847/g7t)
 
-### [新唐人高速入口](https://3g.byui.ga/366698/t5t)
+### [退党网高速入口](https://3g.aart.ml/15847/d8g)
 
-### [大纪元高速入口](https://3g.byui.ga/366698/g7t)
+### [明慧网高速入口](https://3g.aart.ml/15847/e3g)
 
-### [退党网高速入口](https://3g.byui.ga/366698/d8g)
+### [阿波罗高速入口](https://3g.aart.ml/15847/e13a)
 
-### [明慧网高速入口](https://3g.byui.ga/366698/e3g)
+### [看中国高速入口](https://3g.aart.ml/15847/e11n)
 
-### [阿波罗高速入口](https://3g.byui.ga/366698/e13a)
-
-### [看中国高速入口](https://3g.byui.ga/366698/e11n)
-
-### [美国之音高速入口](https://3g.byui.ga/366698/e18m)
-
+### [美国之音高速入口](https://3g.aart.ml/15847/e18m)
 ***
 
 
