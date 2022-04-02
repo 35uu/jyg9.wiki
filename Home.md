@@ -23,7 +23,7 @@
 
 ### [聚缘阁禁闻导航](https://6633ing-moon-747f.gi6vi15d.workers.dev/hao/e20e/)
 
-### [动态网高速入口](https://34.deaac.ml/214789/u44774p)
+### [动态网高速入口](https://x3.cx/t99)
 
 ### [无界网高速入口](https://34.deaac.ml/214789/u12t)
 
