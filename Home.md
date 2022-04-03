@@ -21,7 +21,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://4e.joore.cf/hao/e20e/)
+### [聚缘阁禁闻导航](https://22.vccro.ml/hao/e20e/)
 
 ### [动态网高速入口](https://3.bher.gq/25448/u44774p)
 
