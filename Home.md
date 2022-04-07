@@ -21,7 +21,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://32.aqoo4.ml/aabe/j20e)
+### [聚缘阁禁闻导航](https://27c2.f32.workers.dev)
 
 ### [动态网高速入口](https://3s.juyac.workers.dev/acbe/u44774p)
 
