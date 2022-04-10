@@ -23,26 +23,25 @@
 
 ### [重点推荐翻墙入口](https://x3.cx/123)
 
-### [聚缘阁禁闻导航](https://a5.n2remote.com/kaac/j20e)
+### [聚缘阁禁闻导航](http://33.teapals.com/j20e)
 
-### [动态网高速入口](https://a5.n2remote.com/aaae/e46544p)
+### [动态网高速入口](http://33.teapals.com/e46544p)
 
-### [无界网高速入口](https://a5.n2remote.com/aaae/u12r)
+### [无界网高速入口](http://33.teapals.com/u12r)
 
-### [新唐人高速入口](https://a5.n2remote.com/aaae/t5r)
+### [新唐人高速入口](http://33.teapals.com/t5r)
 
-### [大纪元高速入口](https://a5.n2remote.com/aaae/r7t)
+### [大纪元高速入口](http://33.teapals.com/r7t)
 
-### [退党网高速入口](https://a5.n2remote.com/aaae/r8g)
+### [退党网高速入口](http://33.teapals.com/r8g)
 
-### [明慧网高速入口](https://a5.n2remote.com/aaae/r3g)
+### [明慧网高速入口](http://33.teapals.com/r3g)
 
-### [阿波罗高速入口](https://a5.n2remote.com/aaae/e13w)
+### [阿波罗高速入口](http://33.teapals.com/e13w)
 
-### [看中国高速入口](https://a5.n2remote.com/aaae/w11n)
+### [看中国高速入口](http://33.teapals.com/w11n)
 
-### [美国之音高速入口](https://a5.n2remote.com/aaae/w18m)
-
+### [美国之音高速入口](http://33.teapals.com/w18m)
 ***
 
 
